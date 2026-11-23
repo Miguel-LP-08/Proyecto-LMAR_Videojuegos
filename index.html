@@ -45,12 +45,48 @@
         text-align: center;
     }
 
+    h3 {
+        margin: 20px;
+        margin-top: 0px;
+        background-color: rgb(255, 0, 0);
+        color: white;
+        text-align: center;
+    }
+
     .casilla {
-        background-color: black;
-        color: rgb(234, 0, 255);
+        background-color: rgb(59, 42, 42);
+        color: rgb(229, 3, 250);
         margin: 20px;
         margin-top: 0px;
         padding: 5px;
+    }
+
+    .principales {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 16px;
+        background-color: black;
+        border: solid 2px rgb(231, 0, 252);
+
+        a {
+            box-sizing: border-box;
+            width: 160px;
+            padding: 20px;
+            margin: 10px;
+            border: 2px solid red;
+            text-align: center;
+            text-decoration: none;
+            color: white;
+        }
+
+        .playstation:hover {
+            background-image: url("./img/playstation.jpg");
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
     }
 </style>
 
@@ -60,8 +96,17 @@
         <h2>Miguel Lores Penas y David Dorado</h2>
 
         <p class="casilla">
-            En este proyecto vamos a hablar sobre compañias que se dedican a crear consolas y de compañias que se dedican a crear videojuegos para esas consolas o para jugar en ordenador
+            En este proyecto vamos a hablar sobre compañias que se dedican a crear consolas y de compañias que se
+            dedican a crear videojuegos para esas consolas o para jugar en ordenador
         </p>
+
+        <h2>Compañias Principales que hacen consolas</h2>
+
+        <div class="principales">
+            <a href="./src/playstation.html" class="playstation">Playstation</a>
+            <a href="./src/xbox.html" class="xbox">Xbox</a>
+            <a href="./src/nintendo.html" class="nintendo">Nintendo</a>
+        </div>
     </div>
 </body>
 
