@@ -40,17 +40,16 @@
     h2 {
         margin: 15px;
         margin-top: 0px;
-        background-color: rgb(0, 0, 255);
-        color: white;
+        background: linear-gradient(to left,
+                rgb(255, 0, 0),
+                rgb(0, 154, 0),
+                rgb(0, 0, 255));
+        color: rgb(255, 255, 255);
         text-align: center;
     }
 
-    h3 {
-        margin: 20px;
-        margin-top: 0px;
-        background-color: rgb(255, 0, 0);
-        color: white;
-        text-align: center;
+    h2.compañia {
+        margin-top: 15px;
     }
 
     .casilla {
@@ -79,51 +78,72 @@
             text-align: center;
             text-decoration: none;
             color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        a::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            opacity: 0;
+            transition: opacity 0.4s ease;
         }
 
         .playstation {
             border-color: rgb(80, 222, 251);
             background: linear-gradient(to bottom left,
-                rgb(12, 120, 252),
-                rgb(0, 0, 255));
+                    rgb(12, 120, 252),
+                    rgb(0, 0, 255));
         }
 
-        .playstation:hover {
-            color: transparent;
+        .playstation::before {
             background-image: url("./img/playstation.jpg");
-            background-size: cover;
-            background-repeat: no-repeat;
-            background-position: center;
         }
 
         .xbox {
             border-color: rgb(123, 255, 123);
             background: linear-gradient(to bottom left,
-                rgb(22, 249, 60),
-                rgb(0, 66, 3));
+                    rgb(22, 249, 60),
+                    rgb(0, 66, 3));
         }
 
-        .xbox:hover {
-            color: transparent;
+        .xbox::before {
             background-image: url("./img/xbox.jpg");
-            background-size: cover;
-            background-repeat: no-repeat;
-            background-position: center;
         }
 
         .nintendo {
             border-color: rgb(123, 255, 123);
             background: linear-gradient(to bottom left,
-                rgb(255, 14, 14),
-                rgb(66, 0, 0));
+                    rgb(255, 14, 14),
+                    rgb(66, 0, 0));
         }
 
-        .nintendo:hover {
-            color: transparent;
+        .nintendo::before {
             background-image: url("./img/nintendo.jpg");
-            background-size: cover;
-            background-repeat: no-repeat;
-            background-position: center;
+        }
+
+        .playstation:hover::before,
+        .xbox:hover::before,
+        .nintendo:hover::before,
+        .sega:hover::before {
+            opacity: 1;
+            transition-delay: 0.2s;
+        }
+
+        .sega {
+            border-color: rgb(43, 142, 255);
+            background: linear-gradient(to bottom left,
+                    rgb(0, 0, 0),
+                    rgb(0, 0, 255));
+        }
+
+        .sega::before {
+            background-image: url("./img/sega.jpg");
         }
     }
 </style>
@@ -134,16 +154,28 @@
         <h2>Miguel Lores Penas y David Dorado</h2>
 
         <p class="casilla">
-            En este proyecto vamos a hablar sobre compañias que se dedican a crear consolas y de compañias que se
-            dedican a crear videojuegos para esas consolas o para jugar en ordenador
+            En este proyecto vamos a hablar sobre compañias que se dedican a crear consolas y videojuegos y de compañias
+            que se
+            dedican a crear videojuegos para esas consolas o para jugar en ordenador.
         </p>
 
-        <h2>Compañias Principales que hacen consolas</h2>
+        <h2>Compañias Principales que hacen consolas y videojuegos</h2>
 
         <div class="principales">
             <a href="./src/playstation.html" class="playstation">Playstation</a>
             <a href="./src/xbox.html" class="xbox">Xbox</a>
             <a href="./src/nintendo.html" class="nintendo">Nintendo</a>
+        </div>
+
+        <h2 class="compañia">Compañias influyentes que diseñan videojuegos</h2>
+
+        <div class="principales">
+            <a href="" class="sega">Sega</a>
+            <a href="">Capcom</a>
+            <a href="">Square Enix</a>
+            <a href="">Ubisoft</a>
+            <a href="">Activision</a>
+            <a href="">Rockstar Games</a>
         </div>
     </div>
 </body>
