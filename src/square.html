@@ -1,11 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Square</title>
+    <title>Nintendo</title>
 </head>
+<style>
+    body {
+        background-image: url("");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+    }
+
+    @media (max-width: 600px) {
+        body {
+            background-attachment: scroll;
+        }
+    }
+
+    .contenido {
+        background-color: rgba(255, 255, 255, 0);
+        margin: auto;
+        padding: 2px;
+        margin-top: 30px;
+        width: 80%;
+    }
+
+    h1 {
+        background: linear-gradient(to left,
+                rgba(226, 3, 3, 0.382),
+                rgba(255, 0, 0, 0.352));
+
+        text-align: center;
+        margin: 10px;
+        margin-bottom: 0px;
+        padding: 3px;
+    }
+
+    .menu {
+        background-color: rgba(0, 0, 255, 0.15);
+        text-align: center;
+        padding: 14px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        column-gap: 30px;
+        row-gap: 24px;
+
+        a {
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+            margin: 0;
+            padding: 5px;
+            border: 2px solid rgb(255, 255, 255);
+
+            &:hover {
+                background-color: rgba(2, 130, 251, 0.184);
+                color: white;
+                opacity: 1;
+                transition-delay: 0.2s;
+                transition: opacity 0.4s ease;
+            }
+        }
+    }
+
+    h2 {
+        text-align: center;
+        background: linear-gradient(to left,
+                rgba(255, 255, 255, 0.382),
+                rgba(0, 157, 255, 0.331));
+        margin: 20px;
+    }
+
+    .casilla {
+        background-color: rgba(59, 42, 42, 0.372);
+        color: rgb(13, 36, 246);
+        margin: 20px;
+        margin-top: 0px;
+        margin-bottom: 0px;
+        padding: 5px;
+    }
+
+    .apartado {
+        background-color: rgba(0, 157, 255, 0.268);
+        margin: 20px;
+        margin-bottom: 200px;
+    }
+
+    .textoapartado {
+        text-align: right;
+    }
+
+    .apartado2 {
+        background-color: rgba(0, 157, 255, 0.268);
+        margin: 20px;
+        margin-bottom: 200px;
+    }
+
+    .textoapartado2 {
+        text-align: left;
+    }
+
+    .consola {
+        float: left;
+        width: 20%;
+    }
+
+    .consola2 {
+        float: right;
+        width: 20%;
+    }
+</style>
+
 <body>
-    
+    <div class="contenido">
+        <h1>Square Enix</h1>
+        <main class="menu">
+            <a href="../index.html">Inicio</a>
+            <a href="#definicion">Definicion</a>
+            <a href="#consolas">Consolas</a>
+            <a href="#videojuegos">Videojuegos</a>
+        </main>
+
+        <p class="casilla" id="definicion">Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias vel optio beatae quo atque minus non obcaecati? Facere asperiores doloremque nisi ipsam ex natus quasi maxime aut minima accusantium! Reiciendis.</p>
+        <br>
+        
+        <h2 id="videojuegos">Videojuegos Principales</h2>
+    </div>
 </body>
 </html>

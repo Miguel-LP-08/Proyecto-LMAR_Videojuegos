@@ -7,21 +7,23 @@
     <title>Nintendo</title>
 </head>
 <style>
-    * {
-        padding: 0px;
-        margin: 0px;
+    body {
+        background-image: url("");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        min-height: 100vh;
     }
 
-    body {
-        background: linear-gradient(to bottom left,
-                rgb(255, 0, 0),
-                rgb(134, 12, 12));
-
-        height: 1000px;
+    @media (max-width: 600px) {
+        body {
+            background-attachment: scroll;
+        }
     }
 
     .contenido {
-        background-color: white;
+        background-color: rgba(255, 255, 255, 0);
         margin: auto;
         padding: 2px;
         margin-top: 30px;
@@ -29,151 +31,105 @@
     }
 
     h1 {
+        background: linear-gradient(to left,
+                rgba(226, 3, 3, 0.382),
+                rgba(255, 0, 0, 0.352));
+
+        text-align: center;
         margin: 10px;
         margin-bottom: 0px;
-        background-color: rgb(255, 0, 0);
-        padding: 10px;
+        padding: 3px;
+    }
+
+    .menu {
+        background-color: rgba(0, 0, 255, 0.15);
         text-align: center;
+        padding: 14px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        column-gap: 30px;
+        row-gap: 24px;
+
+        a {
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+            margin: 0;
+            padding: 5px;
+            border: 2px solid rgb(255, 255, 255);
+
+            &:hover {
+                background-color: rgba(2, 130, 251, 0.184);
+                color: white;
+                opacity: 1;
+                transition-delay: 0.2s;
+                transition: opacity 0.4s ease;
+            }
+        }
     }
 
     h2 {
-        margin: 15px;
-        margin-top: 0px;
-        background: linear-gradient(to left,
-                rgb(255, 0, 0),
-                rgb(0, 154, 0),
-                rgb(0, 0, 255));
-        color: rgb(255, 255, 255);
         text-align: center;
-    }
-
-    h2.compañia {
-        margin-top: 15px;
+        background: linear-gradient(to left,
+                rgba(255, 255, 255, 0.382),
+                rgba(0, 157, 255, 0.331));
+        margin: 20px;
     }
 
     .casilla {
-        background-color: rgb(59, 42, 42);
-        color: rgb(229, 3, 250);
+        background-color: rgba(59, 42, 42, 0.372);
+        color: rgb(13, 36, 246);
         margin: 20px;
         margin-top: 0px;
+        margin-bottom: 0px;
         padding: 5px;
     }
 
-    .principales {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 16px;
-        background-color: black;
-        border: solid 2px rgb(231, 0, 252);
+    .apartado {
+        background-color: rgba(0, 157, 255, 0.268);
+        margin: 20px;
+        margin-bottom: 200px;
+    }
 
-        a {
-            box-sizing: border-box;
-            width: 160px;
-            padding: 20px;
-            margin: 10px;
-            border: 2px solid red;
-            text-align: center;
-            text-decoration: none;
-            color: white;
-            position: relative;
-            overflow: hidden;
-        }
+    .textoapartado {
+        text-align: right;
+    }
 
-        a::before {
-            content: "";
-            position: absolute;
-            inset: 0;
-            z-index: 1;
-            background-size: cover;
-            background-repeat: no-repeat;
-            background-position: center;
-            opacity: 0;
-            transition: opacity 0.4s ease;
-        }
+    .apartado2 {
+        background-color: rgba(0, 157, 255, 0.268);
+        margin: 20px;
+        margin-bottom: 200px;
+    }
 
-        .playstation {
-            border-color: rgb(80, 222, 251);
-            background: linear-gradient(to bottom left,
-                    rgb(12, 120, 252),
-                    rgb(0, 0, 255));
-        }
+    .textoapartado2 {
+        text-align: left;
+    }
 
-        .playstation::before {
-            background-image: url("./img/playstation.jpg");
-        }
+    .consola {
+        float: left;
+        width: 20%;
+    }
 
-        .xbox {
-            border-color: rgb(123, 255, 123);
-            background: linear-gradient(to bottom left,
-                    rgb(22, 249, 60),
-                    rgb(0, 66, 3));
-        }
-
-        .xbox::before {
-            background-image: url("./img/xbox.jpg");
-        }
-
-        .nintendo {
-            border-color: rgb(123, 255, 123);
-            background: linear-gradient(to bottom left,
-                    rgb(255, 14, 14),
-                    rgb(66, 0, 0));
-        }
-
-        .nintendo::before {
-            background-image: url("./img/nintendo.jpg");
-        }
-
-        .playstation:hover::before,
-        .xbox:hover::before,
-        .nintendo:hover::before,
-        .sega:hover::before {
-            opacity: 1;
-            transition-delay: 0.2s;
-        }
-
-        .sega {
-            border-color: rgb(43, 142, 255);
-            background: linear-gradient(to bottom left,
-                    rgb(0, 0, 0),
-                    rgb(0, 0, 255));
-        }
-
-        .sega::before {
-            background-image: url("./img/sega.jpg");
-        }
+    .consola2 {
+        float: right;
+        width: 20%;
     }
 </style>
 
 <body>
     <div class="contenido">
-        <h1>Nintendo</h1>
+        <h1>Rockstar</h1>
+        <main class="menu">
+            <a href="../index.html">Inicio</a>
+            <a href="#definicion">Definicion</a>
+            <a href="#consolas">Consolas</a>
+            <a href="#videojuegos">Videojuegos</a>
+        </main>
 
-        <p class="casilla">
-           Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus in atque, nobis, maiores iure dolorem corporis tempore, nisi maxime ipsam magni reprehenderit minus temporibus eligendi illo impedit nostrum esse. Officiis.
-        </p>
-
-        <h2>Videojuegos principales</h2>
-
-        <div class="principales">
-            <img src="" alt="GTA">
-            <img src="" alt="GTAII">
-            <img src="" alt="GTAIII"> 
-            <img src="" alt="GTAIV">
-            <img src="" alt="GTAV">
-            <img src="" alt="GTAVI">
-        </div>
-
-        <footer>
-            &copy; 2026. Todos los derechos reservados 
-            <br>
-            <a href="https://github.com/Miguel-LP-08">Miguel-LP-08</a>
-            <br>
-            <a href="https://github.com/dav14l">dav14l</a>
-        </footer>
+        <p class="casilla" id="definicion">Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias vel optio beatae quo atque minus non obcaecati? Facere asperiores doloremque nisi ipsam ex natus quasi maxime aut minima accusantium! Reiciendis.</p>
+        <br>
+        
+        <h2 id="videojuegos">Videojuegos Principales</h2>
     </div>
 </body>
-
-</html
+</html>
