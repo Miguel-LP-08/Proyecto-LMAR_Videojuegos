@@ -30,9 +30,19 @@
         width: 80%;
     }
 
+    .imagen {
+        width: 50%;
+        float: left;
+    }
+
+    .imagen2 {
+        width: 50%;
+        float: right;
+    }
+
     h1 {
         background: linear-gradient(to left,
-                rgba(55, 226, 3, 0.382),
+                rgba(31, 131, 1, 0.382),
                 rgba(21, 255, 0, 0.352));
 
         text-align: center;
@@ -43,9 +53,12 @@
     }
 
     .menu {
-        background-color: rgba(0, 0, 255, 0.15);
+        background-color: rgba(0, 129, 6, 0.15);
         text-align: center;
         padding: 14px;
+        position: sticky;
+        top: 0;
+        z-index: 10;
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
@@ -61,7 +74,7 @@
             color: white;
 
             &:hover {
-                background-color: rgba(2, 130, 251, 0.184);
+                background-color: rgba(2, 251, 14, 0.184);
                 color: white;
                 opacity: 1;
                 transition-delay: 0.2s;
@@ -74,13 +87,13 @@
         text-align: center;
         background: linear-gradient(to left,
                 rgba(255, 255, 255, 0.382),
-                rgba(0, 157, 255, 0.331));
+                rgba(0, 255, 0, 0.331));
         margin: 20px;
     }
 
     .casilla {
         background-color: rgba(59, 42, 42, 0.372);
-        color: rgb(13, 36, 246);
+        color: rgb(87, 246, 13);
         margin: 20px;
         margin-top: 0px;
         margin-bottom: 0px;
@@ -88,33 +101,115 @@
     }
 
     .apartado {
-        background-color: rgba(0, 157, 255, 0.268);
-        margin: 20px;
+        display: flow-root;
+        background-color: rgba(43, 255, 0, 0.268);
         margin-bottom: 200px;
-    }
 
-    .textoapartado {
-        text-align: right;
+        h3 {
+            font-size: 25px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 20px;
+        }
     }
 
     .apartado2 {
-        background-color: rgba(0, 157, 255, 0.268);
-        margin: 20px;
+        display: flow-root;
+        background-color: rgba(21, 255, 0, 0.268);
         margin-bottom: 200px;
-    }
 
-    .textoapartado2 {
-        text-align: left;
+        h3 {
+            font-size: 25px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 20px;
+        }
     }
 
     .consola {
         float: left;
-        width: 20%;
+        width: 40%;
     }
 
     .consola2 {
         float: right;
-        width: 20%;
+        width: 40%;
+    }
+
+    .video {
+        float: right;
+    }
+
+    .video2 {
+        float: left;
+    }
+
+    .halo {
+        display: flow-root;
+        background-color: rgba(1, 73, 11, 0.268);
+        margin-bottom: 200px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 50%;
+        }
+    }
+
+    .gears {
+        display: flow-root;
+        background-color: rgba(63, 63, 63, 0.268);
+        margin-bottom: 200px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        ul {
+            list-style-position: inside;
+            padding-left: 20px;
+        }
+    }
+
+    .forza {
+        display: flow-root;
+        background-color: rgba(255, 2, 2, 0.268);
+        margin-bottom: 10px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 50%;
+        }
+    }
+
+    footer {
+        background-color: rgba(9, 255, 0, 0.268);
     }
 </style>
 
@@ -128,55 +223,183 @@
             <a href="#videojuegos">Videojuegos</a>
         </main>
 
-        <p class="casilla" id="definicion">Es una reconocida marca y serie de videoconsolas creada y desarrollada por Sony
-            Interactive Entertainment. Desde su debut original en Japón en diciembre de 1994, se ha consolidado como
-            una de las plataformas líderes en la industria de los videojuegos</p>
+        <p class="casilla" id="definicion">es una marca de videojuegos creada por y propiedad de Microsoft que incluye
+            una serie de video-consolas desarrolladas por la misma compañía, de sexta a novena generación, así como
+            aplicaciones (juegos), servicios de streaming y el servicio en línea Xbox Live. La marca fue introducida por
+            primera vez el 8 de noviembre de 2001, en los Estados Unidos, con el lanzamiento de la consola Xbox.</p>
         <br>
         <h2 id="consolas">Consolas Principales</h2>
 
-         <div class="apartado">
-            <img src="" alt="xbox" class="consola">
+        <div class="apartado">
+            <img src="../img/xbox1.jpg" alt="xbox" class="consola">
 
             <div class="textoapartado">
-                <h3>Xbox</h3>
+                <h3>Xbox (2001)</h3>
 
-                <p>La Xbox...</p>
+                <p>La Xbox es una videoconsola doméstica de 32 bits y la primera de la serie de videoconsolas Xbox
+                    fabricada por Microsoft. Vendio un total de 24 Millones de unidades y la producción del sistema se
+                    interrumpió entre 2005 y 2006.</p>
             </div>
+
+            <iframe width="460" height="215" class="video"
+                src="https://www.youtube.com/embed/Lu7o3exy00Q?si=mX3ByAi9oUd3M2cl" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
 
         <br>
 
         <div class="apartado2">
-            <img src="" alt="xbox 360" class="consola2">
+            <img src="../img/xbox360.jpg" alt="xbox 360" class="consola2">
 
             <div class="textoapartado2">
-                <h3>Xbox 360</h3>
+                <h3>Xbox 360 (2005)</h3>
 
-                <p>La Xbox 360...</p>
+                <p>La Xbox 360 es la segunda videoconsola de sobremesa de la marca Xbox producida por Microsoft. Fue
+                    desarrollada en colaboración con IBM y ATI (AMD) y lanzada en América del Sur, América del Norte,
+                    Japón, Europa y Australia entre 2005 y 2006, logro un total de 84 Millones de unidades vendidad y
+                    fue descontinuada en 2016</p>
+
+                <iframe width="460" height="215" class="video2"
+                    src="https://www.youtube.com/embed/viEmWRulTQ4?si=M2yhJw6UVo5F92Eb" title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
         </div>
 
         <div class="apartado">
-            <img src="" alt="xbox one" class="consola">
+            <img src="../img/xbox one.jpg" alt="xbox one" class="consola">
 
             <div class="textoapartado">
                 <h3>Xbox One</h3>
 
-                <p>La Xbox One...</p>
+                <p>La Xbox One es una consola de videojuegos producida por Microsoft. Fue presentada el 21 de mayo de
+                    2013. Es la sucesora de la Xbox 360 y la tercera consola de la marca Xbox. Tiene como unidades
+                    vendidas 58 Millones de consolas y fue descontinuada en el 2022</p>
+
+                <iframe width="460" height="215" class="video"
+                    src="https://www.youtube.com/embed/Spz5olq7K1A?si=ECFRdd23oInaJAhx" title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
         </div>
 
         <div class="apartado2">
-            <img src="" alt="xbox series" class="consola2">
+            <img src="../img/xbox series.png" alt="xbox series" class="consola2">
 
             <div class="textoapartado2">
-                <h3>Xbox Series</h3>
+                <h3>Xbox Series X & S</h3>
 
-                <p>La Xbos Series...</p>
+                <p>La Xbos Series X y series S son una línea de videoconsolas de sobremesa desarrolladas por Microsoft y
+                    la cuarta generación de la familia de consolas Xbox. Han vendido 35 Millones de unidades y a día de
+                    hoy sigue teniendo mantenimiento</p>
+
+                <iframe width="360" height="215" class="video2"
+                    src="https://www.youtube.com/embed/0tUqIHwHDEc?si=5cQnhaKOXC1EAseL" title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe width="360" height="215" class="video"
+                    src="https://www.youtube.com/embed/KHLfCFMKxPg?si=rhPoSDppDskJu6mQ" title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
         </div>
 
         <h2 id="videojuegos">Videojuegos Principales</h2>
+
+        <div class="halo">
+            <img src="../img/halo.jpg" alt="Halo" class="imagen">
+
+            <h3>Halo</h3>
+
+            <p>Videojuego creado por Xbox Game Studios, la compañia que trabaja en los videojuegos exclusivos de Xbox
+                que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Halo: Combat Evolved (2001)</li>
+                <li>Halo 2 (2004)</li>
+                <li>Halo 3 (2007)</li>
+                <li>Halo 4 (2012)</li>
+                <li>Halo 5: Guardians (2015)</li>
+                <li>Halo Infinite (2021)</li>
+                <li>Halo: Campaign Evolved (2026)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video"
+                src="https://www.youtube.com/embed/AMGJ7OMqyvI?si=jZp4Zwj97swObEYy" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="gears">
+            <img src="../img/gearsofwar.jpg" alt="Gears Of War" class="imagen2">
+
+            <h3>Gears Of War</h3>
+
+            <p>Videojuego creado por Xbox Game Studios, la compañia que trabaja en los videojuegos exclusivos de Xbox
+                que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Gears of War (2006)</li>
+                <li>Gears of War 2 (2008)</li>
+                <li>Gears of War 3 (2011)</li>
+                <li>Gears of War: Judgment (2013)</li>
+                <li>Gears of War 4 (2016)</li>
+                <li>Gears of War 5 (2019)</li>
+                <li>Gears Tactics (2020)</li>
+                <li>Gears of War: Reloaded (2025)</li>
+                <li>Gears of War: E-Day (2026)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video2"
+                src="https://www.youtube.com/embed/EC20gLfUHeA?si=DLm1JDCvGlUT9dvb" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="forza">
+            <img src="../img/forza.jpg" alt="Forza Horizon" class="imagen">
+
+            <h3>Forza Horizon & Forza Motorsport</h3>
+
+            <p>Videojuego creado por Xbox Game Studios, la compañia que trabaja en los videojuegos exclusivos de Xbox
+                que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Forza Motorsport (2005)</li>
+                <li>Forza Motorsport 2 (2007)</li>
+                <li>Forza Motorsport 3 (2009)</li>
+                <li>Forza Motorsport 4 (2011)</li>
+                <li>Forza Horizon (2012)</li>
+                <li>Forza Motorsport 5 (2013)</li>
+                <li>Forza Horizon 2 (2014)</li>
+                <li>Forza Motorsport 6 (2015)</li>
+                <li>Forza Horizon 3 (2016)</li>
+                <li>Forza Motorsport 7 (2017)</li>
+                <li>Forza Street (2018)</li>
+                <li>Forza Horizon 4 (2018)</li>
+                <li>Forza Horizon 5 (2021)</li>
+                <li>Forza Motorsport (2023)</li>
+                <li>Forza Horizon 6 (2026)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video" src="https://www.youtube.com/embed/VXedKqX5Wa4?si=9VBk2tzfq2Sf5dFb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <footer>
+            &copy; 2026. Todos los derechos reservados 
+            <br>
+            <a href="https://github.com/Miguel-LP-08">Miguel-LP-08</a>
+            <br>
+            <a href="https://github.com/dav14l">dav14l</a>
+        </footer>
     </div>
 </body>
 

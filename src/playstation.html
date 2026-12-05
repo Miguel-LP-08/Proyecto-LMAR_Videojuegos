@@ -55,6 +55,9 @@
         background-color: rgba(0, 0, 255, 0.15);
         text-align: center;
         padding: 14px;
+        position: sticky;
+        top: 0;
+        z-index: 10;
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
@@ -102,6 +105,7 @@
 
         h3 {
             font-size: 25px;
+            text-align: center;
         }
 
         p {
@@ -116,6 +120,7 @@
 
         h3 {
             font-size: 25px;
+            text-align: center;
         }
 
         p {
@@ -148,6 +153,27 @@
 
         h3 {
             font-size: 25px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 50%;
+        }
+    }
+
+    .horizon {
+        display: flow-root;
+        background-color: rgba(21, 255, 0, 0.268);
+        margin-bottom: 200px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
         }
 
         p {
@@ -160,13 +186,34 @@
         }
     }
 
-    .horizon {
+    .ratchet {
         display: flow-root;
-        background-color: rgba(21, 255, 0, 0.268);
+        background-color: rgba(255, 187, 0, 0.268);
         margin-bottom: 200px;
 
         h3 {
             font-size: 25px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 50%;
+        }
+    }
+
+    .turismo {
+        display: flow-root;
+        background-color: rgba(0, 162, 255, 0.268);
+        margin-bottom: 200px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
         }
 
         p {
@@ -177,6 +224,30 @@
             list-style-position: inside;
             padding-left: 20px;
         }
+    }
+
+    .gow {
+        display: flow-root;
+        background-color: rgba(255, 0, 0, 0.268);
+        margin-bottom: 10px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 50%;
+        }
+    }
+
+    footer {
+        background-color: rgba(0, 157, 255, 0.268);
     }
 </style>
 
@@ -285,8 +356,8 @@
 
             <h3>Astro Bot</h3>
 
-            <p>Videojuego creado por la compañia Team Asobi, una de las compañias que trabajan dentro de Playstation
-                Studios que cuenta con las siguientes entregas:</p>
+            <p>Videojuego creado por la compañia Imsomniac Games, una de las compañias que trabajan dentro de
+                Playstation Studios que cuenta con las siguientes entregas:</p>
 
             <ul>
                 <li>The Playroom (2013)</li>
@@ -309,8 +380,7 @@
             <h3>Horizon</h3>
 
             <p>Videojuego creado por la compañia Guerrilla estudios, una de las compañias que trabajan dentro de
-                Playstation
-                Studios que cuenta con las siguientes entregas:</p>
+                Playstation Studios que cuenta con las siguientes entregas:</p>
 
             <ul>
                 <li>Horizon Zero Dawn (2017)</li>
@@ -325,6 +395,92 @@
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
+
+        <div class="ratchet">
+            <img src="../img/ratchet.jpg" alt="Ratchet & clank" class="imagen">
+
+            <h3>Ratchet & Clank</h3>
+
+            <p>Videojuego creado por la compañia Guerrilla estudios, una de las compañias que trabajan dentro de
+                Playstation Studios que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Ratchet & Clank (2002)</li>
+                <li>Ratchet & Clank 2 (2003)</li>
+                <li>Ratchet & Clank 3 (2004)</li>
+                <li>Ratchet: Gladiator (2005)</li>
+                <li>Ratchet & Clank: Armados hasta los dientes (2007)</li>
+                <li>Ratchet & Clank: En busca del tesoro (2008)</li>
+                <li>Ratchet & Clank: Atrapados en el tiempo (2009)</li>
+                <li>Ratchet & Clank: Into the Nexus (2013)</li>
+                <li>Ratchet & Clank (2016)</li>
+                <li>Ratchet & Clank: Una dimensión aparte (2021)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video"
+                src="https://www.youtube.com/embed/ai3o0XtrnM8?si=NxRX6kUdMSKxP4nK" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="turismo">
+            <img src="../img/turismo.jpg" alt="Gran Turismo" class="imagen2">
+
+            <h3>Gran Turismo</h3>
+
+            <p>Videojuego creado por la compañia Polyphony digital, una de las compañias que trabajan dentro de
+                Playstation Studios que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Gran Turismo (1998)</li>
+                <li>Gran Turismo 2 (2000)</li>
+                <li>Gran Turismo 3 (2001)</li>
+                <li>Gran Turismo 4 (2005)</li>
+                <li>Gran Turismo 5 (2010)</li>
+                <li>Gran Turismo 6 (2013)</li>
+                <li>Gran Turismo Sport (2017)</li>
+                <li>Gran Turismo 7 (2022)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video2"
+                src="https://www.youtube.com/embed/cVNGpCgryVA?si=poikGjK9hvCQoI6e" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="gow">
+            <img src="../img/gow.jpg" alt="God Of War" class="imagen">
+
+            <h3>God Of War</h3>
+
+            <p>Videojuego creado por la compañia Santa Monica Studios, una de las compañias que trabajan dentro de
+                Playstation Studios que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>God of War (2005)</li>
+                <li>God of War II (2007)</li>
+                <li>God of War III (2010)</li>
+                <li>God of War: Chains of Olympus (2008)</li>
+                <li>God of War: Ghost of Sparta (2010)</li>
+                <li>God of War: Betrayal (2007)</li>
+                <li>God of War: Ascension (2013)</li>
+                <li>God of War (2018)</li>
+                <li>God of War Ragnarök (2022)</li>
+                <li>God of War: Sons of Sparta (2026)</li>
+            </ul>
+
+            <iframe width="460" height="215"class="video" src="https://www.youtube.com/embed/K0u_kAWLJOA?si=Ama0WG_PqCjQ_PkH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <footer>
+            &copy; 2026. Todos los derechos reservados 
+            <br>
+            <a href="https://github.com/Miguel-LP-08">Miguel-LP-08</a>
+            <br>
+            <a href="https://github.com/dav14l">dav14l</a>
+        </footer>
     </div>
 </body>
 
