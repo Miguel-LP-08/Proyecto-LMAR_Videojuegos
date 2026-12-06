@@ -30,22 +30,34 @@
         width: 80%;
     }
 
+    .imagen {
+        width: 50%;
+        float: left;
+    }
+
+    .imagen2 {
+        width: 50%;
+        float: right;
+    }
+
     h1 {
         background: linear-gradient(to left,
-                rgba(3, 92, 226, 0.382),
-                rgba(0, 110, 255, 0.352));
-
+                rgba(0, 132, 255, 0.382),
+                rgba(0, 26, 255, 0.352));
         text-align: center;
-        color: white;
         margin: 10px;
         margin-bottom: 0px;
         padding: 3px;
+        color: white;
     }
 
     .menu {
-        background-color: rgba(0, 0, 255, 0.15);
+        background-color: rgba(0, 81, 255, 0.15);
         text-align: center;
         padding: 14px;
+        position: sticky;
+        top: 0;
+        z-index: 10;
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
@@ -60,7 +72,7 @@
             border: 2px solid rgb(255, 255, 255);
 
             &:hover {
-                background-color: rgba(2, 60, 251, 0.184);
+                background-color: rgba(0, 26, 172, 0.184);
                 color: white;
                 opacity: 1;
                 transition-delay: 0.2s;
@@ -73,47 +85,145 @@
         text-align: center;
         background: linear-gradient(to left,
                 rgba(255, 255, 255, 0.382),
-                rgba(0, 157, 255, 0.331));
+                rgba(0, 110, 255, 0.331));
         margin: 20px;
+        color: white;
     }
 
     .casilla {
         background-color: rgba(59, 42, 42, 0.372);
-        color: rgb(13, 36, 246);
+        color: rgb(133, 196, 255);
         margin: 20px;
         margin-top: 0px;
         margin-bottom: 0px;
         padding: 5px;
     }
 
-    .apartado {
-        background-color: rgba(0, 157, 255, 0.268);
-        margin: 20px;
-        margin-bottom: 200px;
-    }
-
-    .textoapartado {
-        text-align: right;
-    }
-
-    .apartado2 {
-        background-color: rgba(0, 157, 255, 0.268);
-        margin: 20px;
-        margin-bottom: 200px;
-    }
-
-    .textoapartado2 {
-        text-align: left;
-    }
-
-    .consola {
-        float: left;
-        width: 20%;
-    }
-
-    .consola2 {
+    .video {
         float: right;
-        width: 20%;
+    }
+
+    .video2 {
+        float: left;
+    }
+
+    .sonic {
+        display: flow-root;
+        background-color: rgba(0, 17, 255, 0.268);
+        margin-bottom: 200px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+            color: white;
+        }
+
+        p {
+            font-size: 20px;
+            color: white;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 50%;
+            color: white;
+        }
+    }
+
+    .racing {
+        display: flow-root;
+        background-color: rgba(0, 255, 242, 0.268);
+        margin-bottom: 200px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+            color: white;
+        }
+
+        p {
+            font-size: 20px;
+            color: white;
+        }
+
+        ul {
+            list-style-position: inside;
+            padding-left: 20px;
+            color: white;
+        }
+    }
+
+    .yakuza {
+        display: flow-root;
+        background-color: rgba(59, 59, 59, 0.268);
+        margin-bottom: 200px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+            color: white;
+        }
+
+        p {
+            font-size: 20px;
+            color: white;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 50%;
+            color: white;
+        }
+    }
+
+    .persona {
+        display: flow-root;
+        background-color: rgba(255, 0, 0, 0.268);
+        margin-bottom: 200px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+            color: white;
+        }
+
+        p {
+            font-size: 20px;
+            color: white;
+        }
+
+        ul {
+            list-style-position: inside;
+            padding-left: 20px;
+            color: white;
+        }
+    }
+
+    .crazy {
+        display: flow-root;
+        background-color: rgba(255, 123, 0, 0.268);
+        margin-bottom: 10px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+            color: white;
+        }
+
+        p {
+            font-size: 20px;
+            color: white;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 50%;
+            color: white;
+        }
+    }
+
+    footer {
+        background-color: rgba(0, 102, 255, 0.268);
     }
 </style>
 
@@ -126,12 +236,173 @@
             <a href="#videojuegos">Videojuegos</a>
         </main>
 
-        <p class="casilla" id="definicion">Es una reconocida marca y serie de videoconsolas creada y desarrollada por Sony
-            Interactive Entertainment. Desde su debut original en Japón en diciembre de 1994, se ha consolidado como
-            una de las plataformas líderes en la industria de los videojuegos</p>
+        <p class="casilla" id="definicion">Es una multinacional japonesa de desarrollo y distribución de videojuegos con
+            sede en Shinagawa (Tokio). Sus dos filiales internacionales, Sega América y Sega Europa, tienen sus sedes en
+            Irvine (California) y Londres, respectivamente. La división de arcade de Sega se denominó Sega Interactive
+            Co.</p>
         <br>
-        
+
         <h2 id="videojuegos">Videojuegos Principales</h2>
+
+        <div class="sonic">
+            <img src="../img/sonic.jpg" alt="Sonic" class="imagen">
+
+            <h3>Sonic The Hedgehog</h3>
+
+            <p>El personaje mas famoso de Sega, con los siguientes juegos:</p>
+
+            <ul>
+                <li>Sonic Adventure (1999)</li>
+                <li>Sonic Adventure 2 (2001)</li>
+                <li>Sonic Advance (2001)</li>
+                <li>Sonic Advance 2 (2003)</li>
+                <li>Sonic MegaCollection (2003)</li>
+                <li>Sonic Heroes (2004)</li>
+                <li>Sonic Advance 3 (2004)</li>
+                <li>Sonic Gems Collection (2005)</li>
+                <li>Shadow the Hedgehog (2005)</li>
+                <li>Sonic Rush (2005)</li>
+                <li>Sonic Riders (2006)</li>
+                <li>Sonic Rivals (2006)</li>
+                <li>Sonic y los Anillos Secretos (2007)</li>
+                <li>Sonic Rush Adventure (2007)</li>
+                <li>Sonic Rivals 2 (2007)</li>
+                <li>Sonic Riders: Zero Gravity (2008)</li>
+                <li>Sonic Chronicles: La Hermandad Siniestra (2008)</li>
+                <li>Sonic Unleashed (2008)</li>
+                <li>Sonic y el Caballero Negro (2009)</li>
+                <li>Sonic Classic Collection (2010)</li>
+                <li>Sonic Free Riders (2010)</li>
+                <li>Sonic Colours (2010)</li>
+                <li>Sonic Generations (2011)</li>
+                <li>Sonic Lost World (2013)</li>
+                <li>Sonic Boom: El Cristal Roto (2014)</li>
+                <li>Sonic Boom: El Ascenso de Lyric (2014)</li>
+                <li>Sonic Boom: Fuego y Hielo (2016)</li>
+                <li>Sonic Forces (2017)</li>
+                <li>Sonic Mania Plus (2018)</li>
+                <li>Mario & Sonic at the Olympic Games Tokyo 2020 (2019)</li>
+                <li>Sonic Colours: Ultimate (2021)</li>
+                <li>Sonic Origins (2022)</li>
+                <li>Sonic Frontiers (2022)</li>
+                <li>Sonic Origins Plus (2023)</li>
+                <li>Sonic Superstars (2023)</li>
+                <li>Sonic X Shadow Generations (2024)</li>
+                <li>Sonic Frontiers: Definitive Edition (2026)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video"
+                src="https://www.youtube.com/embed/hv_zibBXjlg?si=N3Mz6QR7ZykH_rcY" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="racing">
+            <img src="../img/racing.jpg" alt="Sonic Racing" class="imagen2">
+
+            <h3>Sonic Racing & Sega All-Stars Racing</h3>
+
+            <p>Saga de juegos de carreras tanto de Sonic como de Sonic y personajes estrella de Sega</p>
+
+            <ul>
+                <li>Sonic and SEGA All-Stars Racing (2010)</li>
+                <li>Sonic & All-Stars Racing Transformed (2012)</li>
+                <li>Team Sonic Racing (2019)</li>
+                <li>Sonic Racing: CrossWorlds (2025)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video2"
+                src="https://www.youtube.com/embed/lg591kVaGlc?si=edZUnlIx3lRE1Iv0" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="yakuza">
+            <img src="../img/yakuza.jpg" alt="Yakuza" class="imagen">
+
+            <h3>Yakuza</h3>
+
+            <p>Una de las sagas mas significativas de Sega que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Yakuza (2006)</li>
+                <li>Yakuza 2 (2008)</li>
+                <li>Yakuza: Kenzan! (2008)</li>
+                <li>Yakuza 3 (2010)</li>
+                <li>Yakuza 4 (2011)</li>
+                <li>Yakuza: Dead Souls (2012)</li>
+                <li>Yakuza 0 (2015)</li>
+                <li>Yakuza 5 (2015)</li>
+                <li>Yakuza Kiwami (2016)</li>
+                <li>Yakuza 6: The Song of Life (2018)</li>
+                <li>Yakuza Kiwami 2 (2018)</li>
+                <li>Yakuza: Like a Dragon (2020)</li>
+                <li>Yakuza 3 Remastered (2021)</li>
+                <li>Yakuza 4 Remastered (2021)</li>
+                <li>Yakuza 5 Remastered (2021)</li>
+                <li>Like a Dragon: Ishin! (2023)</li>
+                <li>Like a Dragon Gaiden: The Man Who Erased His Name (2023)</li>
+                <li>Like a Dragon: Infinite Wealth (2024)</li>
+                <li>Yakuza 0: Director's Cut (2025)</li>
+                <li>Yakuza Kiwami 3 y Dark Ties (2025)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video"
+                src="https://www.youtube.com/embed/liEHHmnZdMo?si=zlPHVwietFJ0URP0" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="persona">
+            <img src="../img/persona.jpg" alt="Persona" class="imagen2">
+
+            <h3>Persona</h3>
+
+            <p>Reconocida saga de Sega con las siguientes entregas:</p>
+
+            <ul>
+                <li>Revelations: Persona (1996)</li>
+                <li>Persona 2: Innocent Sin (1999)</li>
+                <li>Persona 2: Eternal Punishment (2000)</li>
+                <li>Persona 3 (2006)</li>
+                <li>Persona 4 (2008)</li>
+                <li>Persona 4 Golden (2012)</li>
+                <li>Persona 5 (2016)</li>
+                <li>Persona 5 Royal (2019)</li>
+                <li>Persona 3 Reload (2024)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video2" src="https://www.youtube.com/embed/QnDzJ9KzuV4?si=Uy5Lxrwy7p6ocEqs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="crazy">
+            <img src="../img/crazy.jpg" alt="Crazy Taxi" class="imagen">
+
+            <h3>Crazy Taxi</h3>
+
+            <p>Un clasico de Sega muy reconocido que va a tener un remake en 2027</p>
+
+            <ul>
+                <li>Crazy Taxi (2000)</li>
+                <li>Crazy Taxi 2 (2001)</li>
+                <li>Crazy Taxi 3 (2002)</li>
+                <li>Crazy Taxi: Fare Wars (2007)</li>
+                <li>Crazy Taxi: World Tour (2027)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video" src="https://www.youtube.com/embed/ePi8tDdKuWw?si=eYJB71vOFB5dWaZs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <footer>
+            &copy; 2026. Todos los derechos reservados 
+            <br>
+            <a href="https://github.com/Miguel-LP-08">Miguel-LP-08</a>
+            <br>
+            <a href="https://github.com/dav14l">dav14l</a>
+        </footer>
     </div>
 </body>
 
