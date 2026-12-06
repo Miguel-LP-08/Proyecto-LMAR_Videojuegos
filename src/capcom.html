@@ -1,11 +1,408 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Capcom</title>
 </head>
+<style>
+    body {
+        background-image: url("../img/capcom-fondo.jpg");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+    }
+
+    @media (max-width: 600px) {
+        body {
+            background-attachment: scroll;
+        }
+    }
+
+    .contenido {
+        background-color: rgba(255, 255, 255, 0);
+        margin: auto;
+        padding: 2px;
+        margin-top: 30px;
+        width: 80%;
+    }
+
+    .imagen {
+        width: 50%;
+        float: left;
+    }
+
+    .imagen2 {
+        width: 50%;
+        float: right;
+    }
+
+    h1 {
+        background: linear-gradient(to left,
+                rgba(0, 38, 255, 0.382),
+                rgba(0, 183, 255, 0.352));
+        text-align: center;
+        margin: 10px;
+        margin-bottom: 0px;
+        padding: 3px;
+        color: white;
+    }
+
+    .menu {
+        background-color: rgba(0, 81, 255, 0.15);
+        text-align: center;
+        padding: 14px;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        column-gap: 30px;
+        row-gap: 24px;
+
+        a {
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+            margin: 0;
+            padding: 5px;
+            border: 2px solid rgb(255, 255, 255);
+
+            &:hover {
+                background-color: rgba(0, 38, 255, 0.184);
+                color: rgb(0, 25, 250);
+                opacity: 1;
+                transition-delay: 0.2s;
+                transition: opacity 0.4s ease;
+            }
+        }
+    }
+
+    h2 {
+        text-align: center;
+        background: linear-gradient(to left,
+                rgba(255, 255, 255, 0.382),
+                rgba(0, 38, 255, 0.331));
+        margin: 20px;
+        color: white;
+    }
+
+    .casilla {
+        background-color: rgba(59, 42, 42, 0.372);
+        color: rgb(17, 0, 255);
+        margin: 20px;
+        margin-top: 0px;
+        margin-bottom: 0px;
+        padding: 5px;
+    }
+
+    .video {
+        float: right;
+    }
+
+    .video2 {
+        float: left;
+    }
+
+    .resident {
+        display: flow-root;
+        background-color: rgba(82, 82, 82, 0.268);
+        margin-bottom: 200px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+            color: white;
+        }
+
+        p {
+            font-size: 20px;
+            color: white;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 50%;
+            color: white;
+        }
+    }
+
+    .monster {
+        display: flow-root;
+        background-color: rgba(255, 196, 0, 0.268);
+        margin-bottom: 200px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+            color: white;
+        }
+
+        p {
+            font-size: 20px;
+            color: white;
+        }
+
+        ul {
+            list-style-position: inside;
+            padding-left: 20px;
+            color: white;
+        }
+    }
+
+    .street {
+        display: flow-root;
+        background-color: rgba(255, 0, 0, 0.268);
+        margin-bottom: 200px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+            color: white;
+        }
+
+        p {
+            font-size: 20px;
+            color: white;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 50%;
+            color: white;
+        }
+    }
+
+    .mega {
+        display: flow-root;
+        background-color: rgba(0, 162, 255, 0.268);
+        margin-bottom: 200px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+            color: white;
+        }
+
+        p {
+            font-size: 20px;
+            color: white;
+        }
+
+        ul {
+            list-style-position: inside;
+            padding-left: 20px;
+            color: white;
+        }
+    }
+
+    .devil {
+        display: flow-root;
+        background-color: rgba(158, 0, 0, 0.268);
+        margin-bottom: 10px;
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+            color: white;
+        }
+
+        p {
+            font-size: 20px;
+            color: white;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 50%;
+            color: white;
+        }
+    }
+
+    footer {
+        background-color: rgba(0, 153, 255, 0.268);
+    }
+</style>
+
 <body>
-    
+    <div class="contenido">
+        <h1>Capcom</h1>
+        <main class="menu">
+            <a href="../index.html">Inicio</a>
+            <a href="#definicion">Definicion</a>
+            <a href="#videojuegos">Videojuegos</a>
+        </main>
+
+        <p class="casilla" id="definicion">Es una empresa de videojuegos japonesa. Ha creado una serie de franquicias de
+            juegos aclamadas por la crítica y con ventas multimillonarias</p>
+        <br>
+
+        <h2 id="videojuegos">Videojuegos Principales</h2>
+
+        <div class="resident">
+            <img src="../img/residentEvil.jpg" alt="Resident Evil" class="imagen">
+
+            <h3>Resident Evil</h3>
+
+            <p>Una de las sagas mas reconocidas y significativas de Capcom que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Resident Evil (1997)</li>
+                <li>Resident Evil 2 (1998)</li>
+                <li>Resident Evil 3: Memesis (2000)</li>
+                <li>Resident Evil Code: Veronica (2000)</li>
+                <li>Resident Evil Code: Veronica X (2001)</li>
+                <li>Resident Evil Survivor 2 Code: Veronica (2002)</li>
+                <li>Resident Evil Remake (2002)</li>
+                <li>Resident Evil Zero (2003)</li>
+                <li>Resident Evil Dead Aim (2003)</li>
+                <li>Resident Evil Outbreak (2004)</li>
+                <li>Resident Evil 4 (2005)</li>
+                <li>Resident Evil Deadly Silence (2006)</li>
+                <li>Resident Evil Umbrella Chronicles (2007)</li>
+                <li>Resident Evil 5 (2009)</li>
+                <li>Resident Evil: The Darkside Chronicles (2009)</li>
+                <li>Resident Evil Zero Wii Edition (2010)</li>
+                <li>Resident Evil: The Mercenaries 3D (2011)</li>
+                <li>Resident Evil: Revival Selection (2011)</li>
+                <li>Resident Evil 4 HD (2011)</li>
+                <li>Resident Evil Code: Veronica HD (2011)</li>
+                <li>Resident Evil Revelations (2012)</li>
+                <li>Resident Evil: Operation Raccoon City (2012)</li>
+                <li>Resident Evil: The Umbrella Chronicles (2012)</li>
+                <li>Resident Evil: Chronicles HD Collection (2012)</li>
+                <li>Resident Evil 6 (2012)</li>
+                <li>Resident Evil 4 Ultimate HD Edition (2014)</li>
+                <li>Resident Evil HD Remaster (2015)</li>
+                <li>Resident Evil Revelations 2 (2015)</li>
+                <li>Resident Evil Zero HD Remaster (2016)</li>
+                <li>Umbrella Corps (2016)</li>
+                <li>Resident Evil 7 (2017)</li>
+                <li>Resident Evil 2 Remake (2019)</li>
+                <li>Resident Evil 0 (2019)</li>
+                <li>Resident Evil 3 Remake (2020)</li>
+                <li>Resident Evil 8: Village (2021)</li>
+                <li>Resident Evil 4 Remake (2023)</li>
+                <li>Resident Evil Requiem (2026)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video"
+                src="https://www.youtube.com/embed/POz1-EmLsTY?si=zrQRVH6X9r_lbxJf" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="monster">
+            <img src="../img/monsterHunter.jpg" alt="Monster Hunter" class="imagen2">
+            <h3>Monster Hunter</h3>
+
+            <p>Reconocida saga de Capcom que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Monster Hunter (2005)</li>
+                <li>Monster Hunter Freedom (2006)</li>
+                <li>Monster Hunter 2 (2006)</li>
+                <li>Monster Hunter Freedom 2 (2007)</li>
+                <li>Monster Hunter Frontier (2007)</li>
+                <li>Monster Hunter Freedom Unite (2009)</li>
+                <li>Monster Hunter Tri (2010)</li>
+                <li>Monster Hunter 3 Ultimate (2013)</li>
+                <li>Monster Hunter 4 (2013)</li>
+                <li>Monster Hunter 4 Ultimate (2015)</li>
+                <li>Monster Hunter Generations (2016)</li>
+                <li>Monster Hunter Stories (2017)</li>
+                <li>Monster Hunter World (2018)</li>
+                <li>Monster Hunter Generations Ultimate (2018)</li>
+                <li>Monster Hunter World: Iceborne (2019)</li>
+                <li>Monster Hunter Rise (2021)</li>
+                <li>Monster Hunter Stories 2: Wings of Ruin (2021)</li>
+                <li>Monster Hunter Rise: Sunbreak (2022)</li>
+                <li>Monster Hunter Wilds (2025)</li>
+                <li>Monster Hunter Stories 3: Twisted Reflection (2026)</li>
+            </ul>
+
+            <iframe width="460" height="215" src="https://www.youtube.com/embed/a_wNFT4j6qI?si=EKJ2BRE5Cg3gvrTA"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="street">
+            <img src="../img/streetFighter.jpg" alt="Street Fighter" class="imagen">
+            <h3>Street Fighter</h3>
+
+            <p>La saga más conocida de Capcom que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Street Fighter (1987)</li>
+                <li>Street Fighter II (1991)</li>
+                <li>Street Fighter Alpha (1995)</li>
+                <li>Street Fighter III (1997)</li>
+                <li>Street Fighter IV (2008)</li>
+                <li>Street Fighter V (2016)</li>
+                <li>Street Fighter 6 (2023)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video" src="https://www.youtube.com/embed/1INU3FOJsTw?si=QJAAs1xM-jEUJKl3"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="mega">
+            <img src="../img/megaMan.jpg" alt="Mega Man" class="imagen2">
+            <h3>Mega Man</h3>
+
+            <p>Una de las sagas más conocidad de Capcom que cuenta con las siguientes entregas:</p>
+        
+            <ul>
+                <li>Mega Man (1987)</li>
+                <li>Mega Man 2 (1988)</li>
+                <li>Mega Man 3 (1990)</li>
+                <li>Mega Man 4 (1991)</li>
+                <li>Mega Man 5 (1992)</li>
+                <li>Mega Man 6 (1993)</li>
+                <li>Mega Man 7 (1995)</li>
+                <li>Mega Man 8 (1996)</li>
+                <li>Mega Man & Bass (1998)</li>
+                <li>Mega Man 9 (2008)</li>
+                <li>Mega Man 10 (2010)</li>
+                <li>Mega Man 11 (2018)</li>
+                <li>Mega Man: Dual Override (2027)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video2" src="https://www.youtube.com/embed/4RmSp4cvYgI?si=CSHjIx_MuOtctonM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="devil">
+            <img src="../img/devilMayCry.jpg" alt="Devil May Cry" class="imagen">
+            <h3>Devil May Cry</h3>
+
+            <p>Reconocida saga de Capcom que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Devil May Cry (2001)</li>
+                <li>Devil May Cry 2 (2003)</li>
+                <li>Devil May Cry 3: Dante's Awakening (2005)</li>
+                <li>Devil May Cry 4 (2008)</li>
+                <li>Devil May Cry 5 (2019)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video" src="https://www.youtube.com/embed/g_2VZvi0fQ0?si=r-pr9WYgex2aX76E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <footer>
+            &copy; 2026. Todos los derechos reservados
+            <br>
+            <a href="https://github.com/Miguel-LP-08">Miguel-LP-08</a>
+            <br>
+            <a href="https://github.com/dav14l">dav14l</a>
+        </footer>
+    </div>
 </body>
+
 </html>
