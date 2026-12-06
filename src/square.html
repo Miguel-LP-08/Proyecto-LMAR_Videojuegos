@@ -4,117 +4,229 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nintendo</title>
-</head>
-<style>
-    body {
-        background-image: url("");
-        background-size: cover;
-        background-position: center;
-        background-attachment: fixed;
-        background-repeat: no-repeat;
-        min-height: 100vh;
-    }
-
-    @media (max-width: 600px) {
+    <title>Square Enix</title>
+    <style>
         body {
-            background-attachment: scroll;
+            background-image: url("../img/Square-Enix-Logo.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            min-height: 100vh;
         }
-    }
 
-    .contenido {
-        background-color: rgba(255, 255, 255, 0);
-        margin: auto;
-        padding: 2px;
-        margin-top: 30px;
-        width: 80%;
-    }
-
-    h1 {
-        background: linear-gradient(to left,
-                rgba(226, 3, 3, 0.382),
-                rgba(255, 0, 0, 0.352));
-
-        text-align: center;
-        margin: 10px;
-        margin-bottom: 0px;
-        padding: 3px;
-    }
-
-    .menu {
-        background-color: rgba(0, 0, 255, 0.15);
-        text-align: center;
-        padding: 14px;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        column-gap: 30px;
-        row-gap: 24px;
-
-        a {
-            text-decoration: none;
-            color: rgb(0, 0, 0);
-            margin: 0;
-            padding: 5px;
-            border: 2px solid rgb(255, 255, 255);
-
-            &:hover {
-                background-color: rgba(2, 130, 251, 0.184);
-                color: white;
-                opacity: 1;
-                transition-delay: 0.2s;
-                transition: opacity 0.4s ease;
+        @media (max-width: 600px) {
+            body {
+                background-attachment: scroll;
             }
         }
-    }
 
-    h2 {
-        text-align: center;
-        background: linear-gradient(to left,
-                rgba(255, 255, 255, 0.382),
-                rgba(0, 157, 255, 0.331));
-        margin: 20px;
-    }
+        .contenido {
+            background-color: rgba(255, 255, 255, 0);
+            margin: auto;
+            padding: 2px;
+            margin-top: 30px;
+            width: 80%;
+        }
 
-    .casilla {
-        background-color: rgba(59, 42, 42, 0.372);
-        color: rgb(13, 36, 246);
-        margin: 20px;
-        margin-top: 0px;
-        margin-bottom: 0px;
-        padding: 5px;
-    }
+        .imagen {
+            width: 50%;
+            float: left;
+        }
 
-    .apartado {
-        background-color: rgba(0, 157, 255, 0.268);
-        margin: 20px;
-        margin-bottom: 200px;
-    }
+        .imagen2 {
+            width: 50%;
+            float: right;
+        }
 
-    .textoapartado {
-        text-align: right;
-    }
+        h1 {
+            background: linear-gradient(to left,
+                    rgba(0, 0, 0, 0.382),
+                    rgba(255, 0, 0, 0.352));
+            text-align: center;
+            margin: 10px;
+            margin-bottom: 0px;
+            padding: 3px;
+            color: white;
+        }
 
-    .apartado2 {
-        background-color: rgba(0, 157, 255, 0.268);
-        margin: 20px;
-        margin-bottom: 200px;
-    }
+        .menu {
+            background-color: rgba(255, 0, 0, 0.15);
+            text-align: center;
+            padding: 14px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            column-gap: 30px;
+            row-gap: 24px;
 
-    .textoapartado2 {
-        text-align: left;
-    }
+            a {
+                text-decoration: none;
+                color: rgb(255, 255, 255);
+                margin: 0;
+                padding: 5px;
+                border: 2px solid rgb(255, 255, 255);
 
-    .consola {
-        float: left;
-        width: 20%;
-    }
+                &:hover {
+                    background-color: rgba(0, 0, 0, 0.184);
+                    color: rgb(250, 0, 0);
+                    opacity: 1;
+                    transition-delay: 0.2s;
+                    transition: opacity 0.4s ease;
+                }
+            }
+        }
 
-    .consola2 {
-        float: right;
-        width: 20%;
-    }
-</style>
+        h2 {
+            text-align: center;
+            background: linear-gradient(to left,
+                    rgba(255, 255, 255, 0.382),
+                    rgba(255, 0, 0, 0.331));
+            margin: 20px;
+            color: white;
+        }
+
+        .casilla {
+            background-color: rgba(59, 42, 42, 0.372);
+            color: rgb(255, 0, 0);
+            margin: 20px;
+            margin-top: 0px;
+            margin-bottom: 0px;
+            padding: 5px;
+        }
+
+        .video {
+            float: right;
+        }
+
+        .video2 {
+            float: left;
+        }
+
+        .final {
+            display: flow-root;
+            background-color: rgba(82, 82, 82, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: rgb(255, 255, 255);
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+                color: rgb(255, 255, 255);
+            }
+        }
+
+        .dragon {
+            display: flow-root;
+            background-color: rgba(0, 225, 255, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: white;
+            }
+
+            ul {
+                list-style-position: inside;
+                padding-left: 20px;
+                color: white;
+            }
+        }
+
+        .kingdom {
+            display: flow-root;
+            background-color: rgba(32, 32, 32, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: rgb(255, 255, 255);
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+                color: rgb(255, 255, 255);
+            }
+        }
+
+        .nier {
+            display: flow-root;
+            background-color: rgba(63, 48, 48, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: white;
+            }
+
+            ul {
+                list-style-position: inside;
+                padding-left: 20px;
+                color: white;
+            }
+        }
+
+        .octopath {
+            display: flow-root;
+            background-color: rgba(70, 60, 15, 0.268);
+            margin-bottom: 10px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: rgb(255, 255, 255);
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+                color: rgb(255, 255, 255);
+            }
+        }
+
+        footer {
+            background-color: rgba(255, 0, 0, 0.268);
+        }
+    </style>
+</head>
+
 
 <body>
     <div class="contenido">
@@ -122,14 +234,164 @@
         <main class="menu">
             <a href="../index.html">Inicio</a>
             <a href="#definicion">Definicion</a>
-            <a href="#consolas">Consolas</a>
             <a href="#videojuegos">Videojuegos</a>
         </main>
 
-        <p class="casilla" id="definicion">Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias vel optio beatae quo atque minus non obcaecati? Facere asperiores doloremque nisi ipsam ex natus quasi maxime aut minima accusantium! Reiciendis.</p>
+        <p class="casilla" id="definicion">es una compañía desarrolladora de videojuegos, fundada en 1975, que tiene
+            juegos populares como Final Fantasy, Dragon Quest, y la saga de acción RPG Kingdom Hearts.</p>
         <br>
-        
+
         <h2 id="videojuegos">Videojuegos Principales</h2>
+
+        <div class="final">
+            <img src="../img/finalFantasy.jpg" alt="Final Fantasy" class="imagen">
+
+            <h3>Final Fantasy</h3>
+
+            <p>La franquicia mas conocida de Square Enix que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Final Fantasy (1987)</li>
+                <li>Final Fantasy II (1988)</li>
+                <li>Final Fantasy III (1990)</li>
+                <li>Final Fantasy IV (1991)</li>
+                <li>Final Fantasy V (1992)</li>
+                <li>Final Fantasy VI (1994)</li>
+                <li>Final Fantasy VII (1997)</li>
+                <li>Final Fantasy VIII (1999)</li>
+                <li>Final Fantasy IX (2000)</li>
+                <li>Final Fantasy X (2001)</li>
+                <li>Final Fantasy XI (MMORPG) (2002)</li>
+                <li>Final Fantasy XII (2006)</li>
+                <li>Final Fantasy XIII (2009)</li>
+                <li>Final Fantasy XIV (MMORPG original) (2010)</li>
+                <li>Final Fantasy XIV: A Realm Reborn (relanzamiento) (2013)</li>
+                <li>Final Fantasy XV (2016)</li>
+                <li>Final Fantasy XVI (2023)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video"
+                src="https://www.youtube.com/embed/2tBnBAkHv9M?si=oT55aDtOlAkGMEHr" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="dragon">
+            <img src="../img/dragonQuest.jpg" alt="Dragon Quest" class="imagen2">
+
+            <h3>Dragon Quest</h3>
+
+            <p>Una de las sagas mas conocidas de Square Enix que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Dragon Quest (1986)</li>
+                <li>Dragon Quest II: Luminarios de la línea legendaria (1987)</li>
+                <li>Dragon Quest III: Semillas de la Salvación (1988)</li>
+                <li>Dragon Quest IV: Capítulos de los Elegidos (1990)</li>
+                <li>Dragon Quest V: La prometida celestial (1992)</li>
+                <li>Dragon Quest VI: Los reinos oníricos (1995)</li>
+                <li>Dragon Quest VII: Fragmentos de un mundo olvidado (2000)</li>
+                <li>Dragon Quest VIII: El periplo del Rey Maldito (2004)</li>
+                <li>Dragon Quest IV DS (2007)</li>
+                <li>Dragon Quest V DS (2008)</li>
+                <li>Dragon Quest IX: Centinelas del firmamento (2009)</li>
+                <li>Dragon Quest X (2012)</li>
+                <li>Dragon Quest VIII 3DS (2015)</li>
+                <li>Dragon Quest XI: Ecos de un pasado perdido (2017)</li>
+                <li>Dragon Quest XI Definitive Edition (2019)</li>
+                <li>Dragon Quest III Remake (2024)</li>
+                <li>Dragon Quest I Remake (2025)</li>
+                <li>Dragon Quest II Remake (2025)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video2"
+                src="https://www.youtube.com/embed/bg0oBJ9cXYM?si=27ruHdEXO3lrUZas" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="kingdom">
+            <img src="../img/kingdomHearts.jpg" alt="" class="imagen">
+
+            <h3>Kingdom Hearts</h3>
+
+            <p>Videojuego caracteristico de Square Enix que está desarrollando una nueva entrega, aparte de eso tiene
+                las siguientes entregas:</p>
+
+            <ul>
+                <li>Kingdom Hearts (2002)</li>
+                <li>Kingdom Hearts Final Mix (2002)</li>
+                <li>Kingdom Hearts: Chain of Memories (2004)</li>
+                <li>Kingdom Hearts II (2005)</li>
+                <li>Kingdom Hearts II Final Mix (2007)</li>
+                <li>Kingdom Hearts Birth by Sleep Final Mix (2011)</li>
+                <li>Kingdom Hearts 3D: Dream Drop Distance (2012)</li>
+                <li>Kingdom Hearts 0.2 Birth by Sleep: A Fragmentary Passage (2017)</li>
+                <li>Kingdom Hearts III (2019)</li>
+                <li>Kingdom Hearts III Re Mind (DLC) (2020)</li>
+                <li>Kingdom Hearts Dark Road (2020)</li>
+                <li>Kingdom Hearts: Melody of Memory (2020)</li>
+                <li>Kingdom Hearts IV (en desarrollo)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video"
+                src="https://www.youtube.com/embed/lvTA95QRKxE?si=WP1Rk4GseIHQ8sG5" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="nier">
+            <img src="../img/NieR.jpg" alt="NieR" class="imagen2">
+
+            <h3>NieR</h3>
+
+            <p>Una de las sagas mas conocidas de Square Enix que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>NieR (2010)</li>
+                <li>NieR: Automata (2017)</li>
+                <li>NieR: Automata Become as Gods Edition (2018)</li>
+                <li>NieR Replicant ver.1.22474487139... (2021)</li>
+                <li>NieR: Automata The End of YoRHa Edition (2022)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video2"
+                src="https://www.youtube.com/embed/wJxNhJ8fjFk?si=J5BY4WiHFj_ImHpk" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="octopath">
+            <img src="../img/octopathTraveler.jpg" alt="Octopath Traveler" class="imagen">
+
+            <h3>Octopath Traveler</h3>
+
+            <p>Saga conocida de Square Enix que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Octopath Traveler (2018)</li>
+                <li>Octopath Traveler II (2023)</li>
+                <li>Octopath Traveler 0 (2025)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video"
+                src="https://www.youtube.com/embed/PSRFT5OVqKs?si=M5dnJu3DVPBOnwhO" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <footer>
+            <p>&copy; 2026. Todos los derechos reservados</p>
+            <a href="https://github.com/Miguel-LP-08">Miguel-LP-08</a>
+            <br>
+            <a href="https://github.com/dav14l">dav14l</a>
+        </footer>
     </div>
 </body>
+
 </html>
