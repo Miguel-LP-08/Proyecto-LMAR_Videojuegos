@@ -5,227 +5,231 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Capcom</title>
-</head>
-<style>
-    body {
-        background-image: url("../img/capcom-fondo.jpg");
-        background-size: cover;
-        background-position: center;
-        background-attachment: fixed;
-        background-repeat: no-repeat;
-        min-height: 100vh;
-    }
-
-    @media (max-width: 600px) {
+    <style>
         body {
-            background-attachment: scroll;
+            background-image: url("../img/capcom-fondo.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            min-height: 100vh;
         }
-    }
 
-    .contenido {
-        background-color: rgba(255, 255, 255, 0);
-        margin: auto;
-        padding: 2px;
-        margin-top: 30px;
-        width: 80%;
-    }
-
-    .imagen {
-        width: 50%;
-        float: left;
-    }
-
-    .imagen2 {
-        width: 50%;
-        float: right;
-    }
-
-    h1 {
-        background: linear-gradient(to left,
-                rgba(0, 38, 255, 0.382),
-                rgba(0, 183, 255, 0.352));
-        text-align: center;
-        margin: 10px;
-        margin-bottom: 0px;
-        padding: 3px;
-        color: white;
-    }
-
-    .menu {
-        background-color: rgba(0, 81, 255, 0.15);
-        text-align: center;
-        padding: 14px;
-        position: sticky;
-        top: 0;
-        z-index: 10;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        column-gap: 30px;
-        row-gap: 24px;
-
-        a {
-            text-decoration: none;
-            color: rgb(255, 255, 255);
-            margin: 0;
-            padding: 5px;
-            border: 2px solid rgb(255, 255, 255);
-
-            &:hover {
-                background-color: rgba(0, 38, 255, 0.184);
-                color: rgb(0, 25, 250);
-                opacity: 1;
-                transition-delay: 0.2s;
-                transition: opacity 0.4s ease;
+        @media (max-width: 600px) {
+            body {
+                background-attachment: scroll;
             }
         }
-    }
 
-    h2 {
-        text-align: center;
-        background: linear-gradient(to left,
-                rgba(255, 255, 255, 0.382),
-                rgba(0, 38, 255, 0.331));
-        margin: 20px;
-        color: white;
-    }
+        .contenido {
+            background-color: rgba(255, 255, 255, 0);
+            margin: auto;
+            padding: 2px;
+            margin-top: 30px;
+            width: 80%;
+        }
 
-    .casilla {
-        background-color: rgba(59, 42, 42, 0.372);
-        color: rgb(17, 0, 255);
-        margin: 20px;
-        margin-top: 0px;
-        margin-bottom: 0px;
-        padding: 5px;
-    }
+        .imagen {
+            width: 50%;
+            float: left;
+        }
 
-    .video {
-        float: right;
-    }
+        .imagen2 {
+            width: 50%;
+            float: right;
+        }
 
-    .video2 {
-        float: left;
-    }
-
-    .resident {
-        display: flow-root;
-        background-color: rgba(82, 82, 82, 0.268);
-        margin-bottom: 200px;
-
-        h3 {
-            font-size: 25px;
+        h1 {
+            background: linear-gradient(to left,
+                    rgba(0, 38, 255, 0.382),
+                    rgba(0, 183, 255, 0.352));
             text-align: center;
+            margin: 10px;
+            margin-bottom: 0px;
+            padding: 3px;
             color: white;
         }
 
-        p {
-            font-size: 20px;
-            color: white;
-        }
-
-        ul {
-            list-style-position: inside;
-            margin-left: 50%;
-            color: white;
-        }
-    }
-
-    .monster {
-        display: flow-root;
-        background-color: rgba(255, 196, 0, 0.268);
-        margin-bottom: 200px;
-
-        h3 {
-            font-size: 25px;
+        .menu {
+            background-color: rgba(0, 81, 255, 0.15);
             text-align: center;
-            color: white;
+            padding: 14px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            column-gap: 30px;
+            row-gap: 24px;
+
+            a {
+                text-decoration: none;
+                color: rgb(255, 255, 255);
+                margin: 0;
+                padding: 5px;
+                border: 2px solid rgb(255, 255, 255);
+
+                &:hover {
+                    background-color: rgba(0, 38, 255, 0.184);
+                    color: rgb(0, 25, 250);
+                    opacity: 1;
+                    transition-delay: 0.2s;
+                    transition: opacity 0.4s ease;
+                }
+            }
         }
 
-        p {
-            font-size: 20px;
-            color: white;
-        }
-
-        ul {
-            list-style-position: inside;
-            padding-left: 20px;
-            color: white;
-        }
-    }
-
-    .street {
-        display: flow-root;
-        background-color: rgba(255, 0, 0, 0.268);
-        margin-bottom: 200px;
-
-        h3 {
-            font-size: 25px;
+        h2 {
             text-align: center;
+            background: linear-gradient(to left,
+                    rgba(255, 255, 255, 0.382),
+                    rgba(0, 38, 255, 0.331));
+            margin: 20px;
             color: white;
         }
 
-        p {
-            font-size: 20px;
-            color: white;
+        .casilla {
+            background-color: rgba(59, 42, 42, 0.372);
+            color: rgb(17, 0, 255);
+            margin: 20px;
+            margin-top: 0px;
+            margin-bottom: 0px;
+            padding: 5px;
         }
 
-        ul {
-            list-style-position: inside;
-            margin-left: 50%;
-            color: white;
-        }
-    }
-
-    .mega {
-        display: flow-root;
-        background-color: rgba(0, 162, 255, 0.268);
-        margin-bottom: 200px;
-
-        h3 {
-            font-size: 25px;
-            text-align: center;
-            color: white;
+        .video {
+            float: right;
         }
 
-        p {
-            font-size: 20px;
-            color: white;
+        .video2 {
+            float: left;
         }
 
-        ul {
-            list-style-position: inside;
-            padding-left: 20px;
-            color: white;
+        .resident {
+            display: flow-root;
+            background-color: rgba(82, 82, 82, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: white;
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+                color: white;
+            }
         }
-    }
 
-    .devil {
-        display: flow-root;
-        background-color: rgba(158, 0, 0, 0.268);
-        margin-bottom: 10px;
+        .monster {
+            display: flow-root;
+            background-color: rgba(255, 196, 0, 0.268);
+            margin-bottom: 200px;
 
-        h3 {
-            font-size: 25px;
-            text-align: center;
-            color: white;
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: white;
+            }
+
+            ul {
+                list-style-position: inside;
+                padding-left: 20px;
+                color: white;
+            }
         }
 
-        p {
-            font-size: 20px;
-            color: white;
+        .street {
+            display: flow-root;
+            background-color: rgba(255, 0, 0, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: white;
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+                color: white;
+            }
         }
 
-        ul {
-            list-style-position: inside;
-            margin-left: 50%;
-            color: white;
-        }
-    }
+        .mega {
+            display: flow-root;
+            background-color: rgba(0, 162, 255, 0.268);
+            margin-bottom: 200px;
 
-    footer {
-        background-color: rgba(0, 153, 255, 0.268);
-    }
-</style>
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: white;
+            }
+
+            ul {
+                list-style-position: inside;
+                padding-left: 20px;
+                color: white;
+            }
+        }
+
+        .devil {
+            display: flow-root;
+            background-color: rgba(158, 0, 0, 0.268);
+            margin-bottom: 10px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: white;
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+                color: white;
+            }
+        }
+
+        footer {
+            background-color: rgba(0, 153, 255, 0.268);
+        }
+
+        .iframe {
+            border: 0;
+        }
+    </style>
+</head>
 
 <body>
     <div class="contenido">
@@ -291,7 +295,7 @@
 
             <iframe width="460" height="215" class="video"
                 src="https://www.youtube.com/embed/POz1-EmLsTY?si=zrQRVH6X9r_lbxJf" title="YouTube video player"
-                style="border: 0;"
+                class="iframe"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -326,7 +330,7 @@
             </ul>
 
             <iframe width="460" height="215" src="https://www.youtube.com/embed/a_wNFT4j6qI?si=EKJ2BRE5Cg3gvrTA"
-                title="YouTube video player" style="border: 0;"
+                title="YouTube video player" class="iframe"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -349,7 +353,7 @@
 
             <iframe width="460" height="215" class="video"
                 src="https://www.youtube.com/embed/1INU3FOJsTw?si=QJAAs1xM-jEUJKl3" title="YouTube video player"
-                style="border: 0;"
+                class="iframe"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -378,7 +382,7 @@
 
             <iframe width="460" height="215" class="video2"
                 src="https://www.youtube.com/embed/4RmSp4cvYgI?si=CSHjIx_MuOtctonM" title="YouTube video player"
-                style="border: 0;"
+                class="iframe"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -399,7 +403,7 @@
 
             <iframe width="460" height="215" class="video"
                 src="https://www.youtube.com/embed/g_2VZvi0fQ0?si=r-pr9WYgex2aX76E" title="YouTube video player"
-                style="border: 0;"
+                class="iframe"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>

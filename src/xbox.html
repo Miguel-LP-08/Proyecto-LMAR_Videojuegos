@@ -5,213 +5,217 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Xbox</title>
-</head>
-<style>
-    body {
-        background-image: url("../img/xbox-fondo.jpg");
-        background-size: cover;
-        background-position: center;
-        background-attachment: fixed;
-        background-repeat: no-repeat;
-        min-height: 100vh;
-    }
-
-    @media (max-width: 600px) {
+    <style>
         body {
-            background-attachment: scroll;
+            background-image: url("../img/xbox-fondo.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            min-height: 100vh;
         }
-    }
 
-    .contenido {
-        background-color: rgba(255, 255, 255, 0);
-        margin: auto;
-        padding: 2px;
-        margin-top: 30px;
-        width: 80%;
-    }
-
-    .imagen {
-        width: 50%;
-        float: left;
-    }
-
-    .imagen2 {
-        width: 50%;
-        float: right;
-    }
-
-    h1 {
-        background: linear-gradient(to left,
-                rgba(31, 131, 1, 0.382),
-                rgba(21, 255, 0, 0.352));
-
-        text-align: center;
-        margin: 10px;
-        margin-bottom: 0px;
-        padding: 3px;
-        color: white;
-    }
-
-    .menu {
-        background-color: rgba(0, 129, 6, 0.15);
-        text-align: center;
-        padding: 14px;
-        position: sticky;
-        top: 0;
-        z-index: 10;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        column-gap: 30px;
-        row-gap: 24px;
-
-        a {
-            text-decoration: none;
-            color: rgb(0, 0, 0);
-            margin: 0;
-            padding: 5px;
-            border: 2px solid rgb(255, 255, 255);
-            color: white;
-
-            &:hover {
-                background-color: rgba(2, 251, 14, 0.184);
-                color: white;
-                opacity: 1;
-                transition-delay: 0.2s;
-                transition: opacity 0.4s ease;
+        @media (max-width: 600px) {
+            body {
+                background-attachment: scroll;
             }
         }
-    }
 
-    h2 {
-        text-align: center;
-        background: linear-gradient(to left,
-                rgba(255, 255, 255, 0.382),
-                rgba(0, 255, 0, 0.331));
-        margin: 20px;
-    }
+        .contenido {
+            background-color: rgba(255, 255, 255, 0);
+            margin: auto;
+            padding: 2px;
+            margin-top: 30px;
+            width: 80%;
+        }
 
-    .casilla {
-        background-color: rgba(59, 42, 42, 0.372);
-        color: rgb(87, 246, 13);
-        margin: 20px;
-        margin-top: 0px;
-        margin-bottom: 0px;
-        padding: 5px;
-    }
+        .imagen {
+            width: 50%;
+            float: left;
+        }
 
-    .apartado {
-        display: flow-root;
-        background-color: rgba(43, 255, 0, 0.268);
-        margin-bottom: 200px;
+        .imagen2 {
+            width: 50%;
+            float: right;
+        }
 
-        h3 {
-            font-size: 25px;
+        h1 {
+            background: linear-gradient(to left,
+                    rgba(31, 131, 1, 0.382),
+                    rgba(21, 255, 0, 0.352));
+
             text-align: center;
+            margin: 10px;
+            margin-bottom: 0px;
+            padding: 3px;
+            color: white;
         }
 
-        p {
-            font-size: 20px;
-        }
-    }
-
-    .apartado2 {
-        display: flow-root;
-        background-color: rgba(21, 255, 0, 0.268);
-        margin-bottom: 200px;
-
-        h3 {
-            font-size: 25px;
+        .menu {
+            background-color: rgba(0, 129, 6, 0.15);
             text-align: center;
+            padding: 14px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            column-gap: 30px;
+            row-gap: 24px;
+
+            a {
+                text-decoration: none;
+                color: rgb(0, 0, 0);
+                margin: 0;
+                padding: 5px;
+                border: 2px solid rgb(255, 255, 255);
+                color: white;
+
+                &:hover {
+                    background-color: rgba(2, 251, 14, 0.184);
+                    color: white;
+                    opacity: 1;
+                    transition-delay: 0.2s;
+                    transition: opacity 0.4s ease;
+                }
+            }
         }
 
-        p {
-            font-size: 20px;
-        }
-    }
-
-    .consola {
-        float: left;
-        width: 40%;
-    }
-
-    .consola2 {
-        float: right;
-        width: 40%;
-    }
-
-    .video {
-        float: right;
-    }
-
-    .video2 {
-        float: left;
-    }
-
-    .halo {
-        display: flow-root;
-        background-color: rgba(1, 73, 11, 0.268);
-        margin-bottom: 200px;
-
-        h3 {
-            font-size: 25px;
+        h2 {
             text-align: center;
+            background: linear-gradient(to left,
+                    rgba(255, 255, 255, 0.382),
+                    rgba(0, 255, 0, 0.331));
+            margin: 20px;
         }
 
-        p {
-            font-size: 20px;
+        .casilla {
+            background-color: rgba(59, 42, 42, 0.372);
+            color: rgb(87, 246, 13);
+            margin: 20px;
+            margin-top: 0px;
+            margin-bottom: 0px;
+            padding: 5px;
         }
 
-        ul {
-            list-style-position: inside;
-            margin-left: 50%;
-        }
-    }
+        .apartado {
+            display: flow-root;
+            background-color: rgba(43, 255, 0, 0.268);
+            margin-bottom: 200px;
 
-    .gears {
-        display: flow-root;
-        background-color: rgba(63, 63, 63, 0.268);
-        margin-bottom: 200px;
+            h3 {
+                font-size: 25px;
+                text-align: center;
+            }
 
-        h3 {
-            font-size: 25px;
-            text-align: center;
-        }
-
-        p {
-            font-size: 20px;
+            p {
+                font-size: 20px;
+            }
         }
 
-        ul {
-            list-style-position: inside;
-            padding-left: 20px;
-        }
-    }
+        .apartado2 {
+            display: flow-root;
+            background-color: rgba(21, 255, 0, 0.268);
+            margin-bottom: 200px;
 
-    .forza {
-        display: flow-root;
-        background-color: rgba(255, 2, 2, 0.268);
-        margin-bottom: 10px;
+            h3 {
+                font-size: 25px;
+                text-align: center;
+            }
 
-        h3 {
-            font-size: 25px;
-            text-align: center;
-        }
-
-        p {
-            font-size: 20px;
+            p {
+                font-size: 20px;
+            }
         }
 
-        ul {
-            list-style-position: inside;
-            margin-left: 50%;
+        .consola {
+            float: left;
+            width: 40%;
         }
-    }
 
-    footer {
-        background-color: rgba(9, 255, 0, 0.268);
-    }
-</style>
+        .consola2 {
+            float: right;
+            width: 40%;
+        }
+
+        .video {
+            float: right;
+        }
+
+        .video2 {
+            float: left;
+        }
+
+        .halo {
+            display: flow-root;
+            background-color: rgba(1, 73, 11, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+            }
+
+            p {
+                font-size: 20px;
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+            }
+        }
+
+        .gears {
+            display: flow-root;
+            background-color: rgba(63, 63, 63, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+            }
+
+            p {
+                font-size: 20px;
+            }
+
+            ul {
+                list-style-position: inside;
+                padding-left: 20px;
+            }
+        }
+
+        .forza {
+            display: flow-root;
+            background-color: rgba(255, 2, 2, 0.268);
+            margin-bottom: 10px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+            }
+
+            p {
+                font-size: 20px;
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+            }
+        }
+
+        footer {
+            background-color: rgba(9, 255, 0, 0.268);
+        }
+
+        .iframe {
+            border: 0;
+        }
+    </style>
+</head>
 
 <body>
     <div class="contenido">
@@ -243,7 +247,7 @@
 
             <iframe width="460" height="215" class="video"
                 src="https://www.youtube.com/embed/Lu7o3exy00Q?si=mX3ByAi9oUd3M2cl" title="YouTube video player"
-                style="border: 0;"
+                class="iframe"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -263,7 +267,7 @@
 
                 <iframe width="460" height="215" class="video2"
                     src="https://www.youtube.com/embed/viEmWRulTQ4?si=M2yhJw6UVo5F92Eb" title="YouTube video player"
-                    style="border: 0;"
+                    class="iframe"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
@@ -281,7 +285,7 @@
 
                 <iframe width="460" height="215" class="video"
                     src="https://www.youtube.com/embed/Spz5olq7K1A?si=ECFRdd23oInaJAhx" title="YouTube video player"
-                    style="border: 0;"
+                    class="iframe"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
@@ -291,7 +295,7 @@
             <img src="../img/xbox series.png" alt="xbox series" class="consola2">
 
             <div class="textoapartado2">
-                <h3>Xbox Series X & S</h3>
+                <h3>Xbox Series X &amp; S</h3>
 
                 <p>La Xbos Series X y series S son una línea de videoconsolas de sobremesa desarrolladas por Microsoft y
                     la cuarta generación de la familia de consolas Xbox. Han vendido 35 Millones de unidades y a día de
@@ -299,12 +303,12 @@
 
                 <iframe width="360" height="215" class="video2"
                     src="https://www.youtube.com/embed/0tUqIHwHDEc?si=5cQnhaKOXC1EAseL" title="YouTube video player"
-                    style="border: 0;"
+                    class="iframe"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                 <iframe width="360" height="215" class="video"
                     src="https://www.youtube.com/embed/KHLfCFMKxPg?si=rhPoSDppDskJu6mQ" title="YouTube video player"
-                    style="border: 0;"
+                    class="iframe"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
@@ -332,7 +336,7 @@
 
             <iframe width="460" height="215" class="video"
                 src="https://www.youtube.com/embed/AMGJ7OMqyvI?si=jZp4Zwj97swObEYy" title="YouTube video player"
-                style="border: 0;"
+                class="iframe"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -359,7 +363,7 @@
 
             <iframe width="460" height="215" class="video2"
                 src="https://www.youtube.com/embed/EC20gLfUHeA?si=DLm1JDCvGlUT9dvb" title="YouTube video player"
-                style="border: 0;"
+                class="iframe"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -367,7 +371,7 @@
         <div class="forza">
             <img src="../img/forza.jpg" alt="Forza Horizon" class="imagen">
 
-            <h3>Forza Horizon & Forza Motorsport</h3>
+            <h3>Forza Horizon &amp; Forza Motorsport</h3>
 
             <p>Videojuego creado por Xbox Game Studios, la compañia que trabaja en los videojuegos exclusivos de Xbox
                 que cuenta con las siguientes entregas:</p>
@@ -392,7 +396,7 @@
 
             <iframe width="460" height="215" class="video"
                 src="https://www.youtube.com/embed/VXedKqX5Wa4?si=9VBk2tzfq2Sf5dFb" title="YouTube video player"
-                style="border: 0;"
+                class="iframe"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
