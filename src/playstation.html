@@ -5,253 +5,251 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PlayStation</title>
-</head>
-<style>
-    body {
-        background-image: url("../img/playstation-fondo.jpg");
-        background-size: cover;
-        background-position: center;
-        background-attachment: fixed;
-        background-repeat: no-repeat;
-        min-height: 100vh;
-    }
-
-    @media (max-width: 600px) {
+    <style>
         body {
-            background-attachment: scroll;
+            background-image: url("../img/playstation-fondo.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            min-height: 100vh;
         }
-    }
 
-    .contenido {
-        background-color: rgba(255, 255, 255, 0);
-        margin: auto;
-        padding: 2px;
-        margin-top: 30px;
-        width: 80%;
-    }
-
-    .imagen {
-        width: 50%;
-        float: left;
-    }
-
-    .imagen2 {
-        width: 50%;
-        float: right;
-    }
-
-    h1 {
-        background: linear-gradient(to left,
-                rgba(3, 51, 226, 0.382),
-                rgba(0, 195, 255, 0.352));
-
-        text-align: center;
-        margin: 10px;
-        margin-bottom: 0px;
-        padding: 3px;
-    }
-
-    .menu {
-        background-color: rgba(0, 0, 255, 0.15);
-        text-align: center;
-        padding: 14px;
-        position: sticky;
-        top: 0;
-        z-index: 10;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        column-gap: 30px;
-        row-gap: 24px;
-
-        a {
-            text-decoration: none;
-            color: rgb(0, 0, 0);
-            margin: 0;
-            padding: 5px;
-            border: 2px solid rgb(255, 255, 255);
-
-            &:hover {
-                background-color: rgba(2, 130, 251, 0.184);
-                color: white;
-                opacity: 1;
-                transition-delay: 0.2s;
-                transition: opacity 0.4s ease;
+        @media (max-width: 600px) {
+            body {
+                background-attachment: scroll;
             }
         }
-    }
 
-    h2 {
-        text-align: center;
-        background: linear-gradient(to left,
-                rgba(255, 255, 255, 0.382),
-                rgba(0, 157, 255, 0.331));
-        margin: 20px;
-    }
+        .contenido {
+            background-color: rgba(255, 255, 255, 0);
+            margin: auto;
+            padding: 2px;
+            margin-top: 30px;
+            width: 80%;
+        }
 
-    .casilla {
-        background-color: rgba(59, 42, 42, 0.372);
-        color: rgb(13, 36, 246);
-        margin: 20px;
-        margin-top: 0px;
-        margin-bottom: 0px;
-        padding: 5px;
-    }
+        .imagen {
+            width: 50%;
+            float: left;
+        }
 
-    .apartado {
-        display: flow-root;
-        background-color: rgba(0, 157, 255, 0.268);
-        margin-bottom: 200px;
+        .imagen2 {
+            width: 50%;
+            float: right;
+        }
 
-        h3 {
-            font-size: 25px;
+        h1 {
+            background: linear-gradient(to left,
+                    rgba(3, 51, 226, 0.382),
+                    rgba(0, 195, 255, 0.352));
+
             text-align: center;
+            margin: 10px;
+            margin-bottom: 0px;
+            padding: 3px;
         }
 
-        p {
-            font-size: 20px;
-        }
-    }
-
-    .apartado2 {
-        display: flow-root;
-        background-color: rgba(0, 157, 255, 0.268);
-        margin-bottom: 200px;
-
-        h3 {
-            font-size: 25px;
+        .menu {
+            background-color: rgba(0, 0, 255, 0.15);
             text-align: center;
+            padding: 14px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            column-gap: 30px;
+            row-gap: 24px;
+
+            a {
+                text-decoration: none;
+                color: rgb(0, 0, 0);
+                margin: 0;
+                padding: 5px;
+                border: 2px solid rgb(255, 255, 255);
+
+                &:hover {
+                    background-color: rgba(2, 130, 251, 0.184);
+                    color: white;
+                    opacity: 1;
+                    transition-delay: 0.2s;
+                    transition: opacity 0.4s ease;
+                }
+            }
         }
 
-        p {
-            font-size: 20px;
-        }
-    }
-
-    .consola {
-        float: left;
-        width: 40%;
-    }
-
-    .consola2 {
-        float: right;
-        width: 40%;
-    }
-
-    .video {
-        float: right;
-    }
-
-    .video2 {
-        float: left;
-    }
-
-    .astrobot {
-        display: flow-root;
-        background-color: rgba(0, 17, 255, 0.268);
-        margin-bottom: 200px;
-
-        h3 {
-            font-size: 25px;
+        h2 {
             text-align: center;
+            background: linear-gradient(to left,
+                    rgba(255, 255, 255, 0.382),
+                    rgba(0, 157, 255, 0.331));
+            margin: 20px;
         }
 
-        p {
-            font-size: 20px;
+        .casilla {
+            background-color: rgba(59, 42, 42, 0.372);
+            color: rgb(13, 36, 246);
+            margin: 20px;
+            margin-top: 0px;
+            margin-bottom: 0px;
+            padding: 5px;
         }
 
-        ul {
-            list-style-position: inside;
-            margin-left: 50%;
-        }
-    }
+        .apartado {
+            display: flow-root;
+            background-color: rgba(0, 157, 255, 0.268);
+            margin-bottom: 200px;
 
-    .horizon {
-        display: flow-root;
-        background-color: rgba(21, 255, 0, 0.268);
-        margin-bottom: 200px;
+            h3 {
+                font-size: 25px;
+                text-align: center;
+            }
 
-        h3 {
-            font-size: 25px;
-            text-align: center;
-        }
-
-        p {
-            font-size: 20px;
+            p {
+                font-size: 20px;
+            }
         }
 
-        ul {
-            list-style-position: inside;
-            padding-left: 20px;
-        }
-    }
+        .apartado2 {
+            display: flow-root;
+            background-color: rgba(0, 157, 255, 0.268);
+            margin-bottom: 200px;
 
-    .ratchet {
-        display: flow-root;
-        background-color: rgba(255, 187, 0, 0.268);
-        margin-bottom: 200px;
+            h3 {
+                font-size: 25px;
+                text-align: center;
+            }
 
-        h3 {
-            font-size: 25px;
-            text-align: center;
-        }
-
-        p {
-            font-size: 20px;
+            p {
+                font-size: 20px;
+            }
         }
 
-        ul {
-            list-style-position: inside;
-            margin-left: 50%;
-        }
-    }
-
-    .turismo {
-        display: flow-root;
-        background-color: rgba(0, 162, 255, 0.268);
-        margin-bottom: 200px;
-
-        h3 {
-            font-size: 25px;
-            text-align: center;
+        .consola {
+            float: left;
+            width: 40%;
         }
 
-        p {
-            font-size: 20px;
+        .consola2 {
+            float: right;
+            width: 40%;
         }
 
-        ul {
-            list-style-position: inside;
-            padding-left: 20px;
-        }
-    }
-
-    .gow {
-        display: flow-root;
-        background-color: rgba(255, 0, 0, 0.268);
-        margin-bottom: 10px;
-
-        h3 {
-            font-size: 25px;
-            text-align: center;
+        .video {
+            float: right;
         }
 
-        p {
-            font-size: 20px;
+        .video2 {
+            float: left;
         }
 
-        ul {
-            list-style-position: inside;
-            margin-left: 50%;
+        .astrobot {
+            display: flow-root;
+            background-color: rgba(0, 17, 255, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+            }
+
+            p {
+                font-size: 20px;
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+            }
         }
-    }
 
-    footer {
-        background-color: rgba(0, 157, 255, 0.268);
-    }
-</style>
+        .horizon {
+            display: flow-root;
+            background-color: rgba(21, 255, 0, 0.268);
+            margin-bottom: 200px;
 
+            h3 {
+                font-size: 25px;
+                text-align: center;
+            }
 
+            p {
+                font-size: 20px;
+            }
+
+            ul {
+                list-style-position: inside;
+                padding-left: 20px;
+            }
+        }
+
+        .ratchet {
+            display: flow-root;
+            background-color: rgba(255, 187, 0, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+            }
+
+            p {
+                font-size: 20px;
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+            }
+        }
+
+        .turismo {
+            display: flow-root;
+            background-color: rgba(0, 162, 255, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+            }
+
+            p {
+                font-size: 20px;
+            }
+
+            ul {
+                list-style-position: inside;
+                padding-left: 20px;
+            }
+        }
+
+        .gow {
+            display: flow-root;
+            background-color: rgba(255, 0, 0, 0.268);
+            margin-bottom: 10px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+            }
+
+            p {
+                font-size: 20px;
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+            }
+        }
+
+        footer {
+            background-color: rgba(0, 157, 255, 0.268);
+        }
+    </style>
+</head>
 
 <body>
     <div class="contenido">
@@ -281,7 +279,7 @@
 
             <iframe class="video" width="460" height="215"
                 src="https://www.youtube.com/embed/5ACHKBxGBlw?si=aNFsh0BuaxmvaIbv" title="YouTube video player"
-                frameborder="0"
+                style="border: 0;"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -299,7 +297,7 @@
 
             <iframe class="video2" width="460" height="215"
                 src="https://www.youtube.com/embed/ua7PFI-zFbQ?si=iaEGR48K75EDJ220" title="YouTube video player"
-                frameborder="0"
+                style="border: 0;"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -313,7 +311,7 @@
 
             <iframe class="video" width="460" height="215"
                 src="https://www.youtube.com/embed/TGP1fl-OmKM?si=Ojgj3pv0EfdmUWYI" title="YouTube video player"
-                frameborder="0"
+                style="border: 0;"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -328,7 +326,7 @@
 
             <iframe class="video2" width="460" height="215"
                 src="https://www.youtube.com/embed/NygHJeiVg10?si=wg5E0nUIqstN7EKx" title="YouTube video player"
-                frameborder="0"
+                style="border: 0;"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -345,7 +343,7 @@
 
             <iframe class="video" width="460" height="215"
                 src="https://www.youtube.com/embed/RkC0l4iekYo?si=2vshUxHYCX-NcH5g" title="YouTube video player"
-                frameborder="0"
+                style="border: 0;"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -369,7 +367,7 @@
 
             <iframe class="video" width="460" height="215"
                 src="https://www.youtube.com/embed/wHMNQzLG_Jg?si=8R-N4Se1K5-vOM5m" title="YouTube video player"
-                frameborder="0"
+                style="border: 0;"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -391,7 +389,7 @@
             </ul>
 
             <iframe width="460" height="215" src="https://www.youtube.com/embed/Lq594XmpPBg?si=yq9AUSxsn1M1vd5X"
-                title="YouTube video player" frameborder="0"
+                title="YouTube video player" style="border: 0;"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -419,7 +417,7 @@
 
             <iframe width="460" height="215" class="video"
                 src="https://www.youtube.com/embed/ai3o0XtrnM8?si=NxRX6kUdMSKxP4nK" title="YouTube video player"
-                frameborder="0"
+                style="border: 0;"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -445,7 +443,7 @@
 
             <iframe width="460" height="215" class="video2"
                 src="https://www.youtube.com/embed/cVNGpCgryVA?si=poikGjK9hvCQoI6e" title="YouTube video player"
-                frameborder="0"
+                style="border: 0;"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -471,12 +469,15 @@
                 <li>God of War: Sons of Sparta (2026)</li>
             </ul>
 
-            <iframe width="460" height="215"class="video" src="https://www.youtube.com/embed/K0u_kAWLJOA?si=Ama0WG_PqCjQ_PkH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe width="460" height="215" class="video"
+                src="https://www.youtube.com/embed/K0u_kAWLJOA?si=Ama0WG_PqCjQ_PkH" title="YouTube video player"
+                style="border: 0;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
 
         <footer>
-            &copy; 2026. Todos los derechos reservados 
-            <br>
+            <p>&copy; 2026. Todos los derechos reservados</p>
             <a href="https://github.com/Miguel-LP-08">Miguel-LP-08</a>
             <br>
             <a href="https://github.com/dav14l">dav14l</a>
