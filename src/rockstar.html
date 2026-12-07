@@ -4,117 +4,204 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nintendo</title>
-</head>
-<style>
-    body {
-        background-image: url("");
-        background-size: cover;
-        background-position: center;
-        background-attachment: fixed;
-        background-repeat: no-repeat;
-        min-height: 100vh;
-    }
-
-    @media (max-width: 600px) {
+    <title>Rockstar</title>
+    <style>
         body {
-            background-attachment: scroll;
+            background-image: url("../img/rockstar-fondo.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            min-height: 100vh;
         }
-    }
 
-    .contenido {
-        background-color: rgba(255, 255, 255, 0);
-        margin: auto;
-        padding: 2px;
-        margin-top: 30px;
-        width: 80%;
-    }
-
-    h1 {
-        background: linear-gradient(to left,
-                rgba(226, 3, 3, 0.382),
-                rgba(255, 0, 0, 0.352));
-
-        text-align: center;
-        margin: 10px;
-        margin-bottom: 0px;
-        padding: 3px;
-    }
-
-    .menu {
-        background-color: rgba(0, 0, 255, 0.15);
-        text-align: center;
-        padding: 14px;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        column-gap: 30px;
-        row-gap: 24px;
-
-        a {
-            text-decoration: none;
-            color: rgb(0, 0, 0);
-            margin: 0;
-            padding: 5px;
-            border: 2px solid rgb(255, 255, 255);
-
-            &:hover {
-                background-color: rgba(2, 130, 251, 0.184);
-                color: white;
-                opacity: 1;
-                transition-delay: 0.2s;
-                transition: opacity 0.4s ease;
+        @media (max-width: 600px) {
+            body {
+                background-attachment: scroll;
             }
         }
-    }
 
-    h2 {
-        text-align: center;
-        background: linear-gradient(to left,
-                rgba(255, 255, 255, 0.382),
-                rgba(0, 157, 255, 0.331));
-        margin: 20px;
-    }
+        .contenido {
+            background-color: rgba(255, 255, 255, 0);
+            margin: auto;
+            padding: 2px;
+            margin-top: 30px;
+            width: 80%;
+        }
 
-    .casilla {
-        background-color: rgba(59, 42, 42, 0.372);
-        color: rgb(13, 36, 246);
-        margin: 20px;
-        margin-top: 0px;
-        margin-bottom: 0px;
-        padding: 5px;
-    }
+        .imagen {
+            width: 50%;
+            float: left;
+        }
 
-    .apartado {
-        background-color: rgba(0, 157, 255, 0.268);
-        margin: 20px;
-        margin-bottom: 200px;
-    }
+        .imagen2 {
+            width: 50%;
+            float: right;
+        }
 
-    .textoapartado {
-        text-align: right;
-    }
+        h1 {
+            background: linear-gradient(to left,
+                    rgba(0, 0, 0, 0.382),
+                    rgba(255, 136, 0, 0.352));
+            text-align: center;
+            margin: 10px;
+            margin-bottom: 0px;
+            padding: 3px;
+        }
 
-    .apartado2 {
-        background-color: rgba(0, 157, 255, 0.268);
-        margin: 20px;
-        margin-bottom: 200px;
-    }
+        .menu {
+            background-color: rgba(255, 166, 0, 0.15);
+            text-align: center;
+            padding: 14px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            column-gap: 30px;
+            row-gap: 24px;
 
-    .textoapartado2 {
-        text-align: left;
-    }
+            a {
+                text-decoration: none;
+                color: rgb(255, 255, 255);
+                margin: 0;
+                padding: 5px;
+                border: 2px solid rgb(255, 255, 255);
 
-    .consola {
-        float: left;
-        width: 20%;
-    }
+                &:hover {
+                    background-color: rgba(0, 0, 0, 0.184);
+                    color: rgb(255, 136, 0);
+                    opacity: 1;
+                    transition-delay: 0.2s;
+                    transition: opacity 0.4s ease;
+                }
+            }
+        }
 
-    .consola2 {
-        float: right;
-        width: 20%;
-    }
-</style>
+        h2 {
+            text-align: center;
+            background: linear-gradient(to left,
+                    rgba(0, 0, 0, 0.382),
+                    rgba(255, 123, 0, 0.331));
+            margin: 20px;
+            color: white;
+        }
+
+        .casilla {
+            background-color: rgba(59, 42, 42, 0.372);
+            color: rgb(255, 145, 0);
+            margin: 20px;
+            margin-top: 0px;
+            margin-bottom: 0px;
+            padding: 5px;
+        }
+
+        .video {
+            float: right;
+        }
+
+        .video2 {
+            float: left;
+        }
+
+        .max {
+            display: flow-root;
+            background-color: rgba(82, 82, 82, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: rgb(255, 255, 255);
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+                color: rgb(255, 255, 255);
+            }
+        }
+
+        .midnight {
+            display: flow-root;
+            background-color: rgba(255, 255, 255, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: white;
+            }
+
+            ul {
+                list-style-position: inside;
+                padding-left: 20px;
+                color: white;
+            }
+        }
+
+        .red {
+            display: flow-root;
+            background-color: rgba(255, 0, 0, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: rgb(255, 255, 255);
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+                color: rgb(255, 255, 255);
+            }
+        }
+
+        .gta {
+            display: flow-root;
+            background-color: rgba(204, 0, 255, 0.268);
+            margin-bottom: 10px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: white;
+            }
+
+            ul {
+                list-style-position: inside;
+                padding-left: 20px;
+                color: white;
+            }
+        }
+
+        footer {
+            background-color: rgba(255, 136, 0, 0.268);
+        }
+    </style>
+</head>
 
 <body>
     <div class="contenido">
@@ -122,14 +209,106 @@
         <main class="menu">
             <a href="../index.html">Inicio</a>
             <a href="#definicion">Definicion</a>
-            <a href="#consolas">Consolas</a>
             <a href="#videojuegos">Videojuegos</a>
         </main>
 
-        <p class="casilla" id="definicion">Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias vel optio beatae quo atque minus non obcaecati? Facere asperiores doloremque nisi ipsam ex natus quasi maxime aut minima accusantium! Reiciendis.</p>
+        <p class="casilla" id="definicion">es una compañía desarrolladora fundada en 1998 y distribuidora de videojuegos
+            adquirido por el distribuidor de videojuegos Take-Two Interactive y creador del motor de videojuego RAGE. La
+            compañía es internacionalmente conocida por títulos como la serie Grand Theft Auto, Max Payne, Midnight Club
+            y Red Dead.</p>
         <br>
-        
+
         <h2 id="videojuegos">Videojuegos Principales</h2>
+
+        <div class="max">
+            <img src="../img/maxPayne.jpg" alt="Max Payne" class="imagen">
+
+            <h3>Max Payne</h3>
+
+            <p>Una de las sagas conocidas de Rockstar que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Max Payne (2001)</li>
+                <li>Max Payne 2: The Fall of Max Payne (2003)</li>
+                <li>Max Payne 3 (2012)</li>
+                <li>Max Payne 1 & 2 Remake (En desarrollo)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video"
+                src="https://www.youtube.com/embed/4Uc_dbG7MR8?si=8kw8aTChaVaQykz-" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="midnight">
+            <img src="../img/midnightClub.jpg" alt="Midnight Club" class="imagen2">
+
+            <h3>Midnight Club</h3>
+
+            <p>Es una de las sagas conocidas de Rockstar que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Midnight Club: Street Racing (2000)</li>
+                <li>Midnight Club II (2003)</li>
+                <li>Midnight Club 3: DUB Edition (2005)</li>
+                <li>Midnight Club 3: DUB Edition Remix (2006)</li>
+                <li>Midnight Club: Los Angeles (2008)</li>
+                <li>Midnight Club: Los Angeles Complete Edition	(2009)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video2" src="https://www.youtube.com/embed/MF-v1HTqGbY?si=0K-Emfc-_YVBx7PB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="red">
+            <img src="../img/redDeadRedemption.jpg" alt="Red Dead Redemption" class="imagen">
+
+            <h3>Red Dead Redemption</h3>
+
+            <p>Una de las sagas mas populares de Rockstar que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Red Dead Revolver (2004)</li>
+                <li>Red Dead Redemption (2010)</li>
+                <li>Red Dead Redemption 2 (2018)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video" src="https://www.youtube.com/embed/gmA6MrX81z4?si=qQTAEtQst3miXQ2Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="gta">
+            <img src="../img/gta.jpg" alt="GTA" class="imagen2">
+
+            <h3>GTA</h3>
+
+            <p>Es la saga mas popular de Rockstar que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Grand Theft Auto (1997)</li>
+                <li>Grand Theft Auto: London 1969 & London 1961 (1999)</li>
+                <li>Grand Theft Auto 2 (1999)</li>
+                <li>Grand Theft Auto III (2001)</li>
+                <li>Grand Theft Auto: Vice City (2002)</li>
+                <li>Grand Theft Auto: San Andreas (2004)</li>
+                <li>Grand Theft Auto: Liberty City Stories (2005)</li>
+                <li>Grand Theft Auto: Vice City Stories (2006)</li>
+                <li>Grand Theft Auto IV (2008)</li>
+                <li>GTA IV: The Lost and Damned y The Ballad of Gay Tony (2009)</li>
+                <li>Grand Theft Auto: Chinatown Wars (2009)</li>
+                <li>Grand Theft Auto V (2013)</li>
+                <li>Grand Theft Auto VI (2026)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video2" src="https://www.youtube.com/embed/dQw4w9WgXcQ?si=_8MHZNnphmdYfbzk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <footer>
+            <p>&copy; 2026. Todos los derechos reservados</p>
+            <a href="https://github.com/Miguel-LP-08">Miguel-LP-08</a>
+            <br>
+            <a href="https://github.com/dav14l">dav14l</a>
+        </footer>
     </div>
 </body>
+
 </html>

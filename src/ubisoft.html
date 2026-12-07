@@ -4,117 +4,228 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nintendo</title>
-</head>
-<style>
-    body {
-        background-image: url("");
-        background-size: cover;
-        background-position: center;
-        background-attachment: fixed;
-        background-repeat: no-repeat;
-        min-height: 100vh;
-    }
-
-    @media (max-width: 600px) {
+    <title>Ubisoft</title>
+    <style>
         body {
-            background-attachment: scroll;
+            background-image: url("../img/ubisoft-fondo.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            min-height: 100vh;
         }
-    }
 
-    .contenido {
-        background-color: rgba(255, 255, 255, 0);
-        margin: auto;
-        padding: 2px;
-        margin-top: 30px;
-        width: 80%;
-    }
-
-    h1 {
-        background: linear-gradient(to left,
-                rgba(226, 3, 3, 0.382),
-                rgba(255, 0, 0, 0.352));
-
-        text-align: center;
-        margin: 10px;
-        margin-bottom: 0px;
-        padding: 3px;
-    }
-
-    .menu {
-        background-color: rgba(0, 0, 255, 0.15);
-        text-align: center;
-        padding: 14px;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        column-gap: 30px;
-        row-gap: 24px;
-
-        a {
-            text-decoration: none;
-            color: rgb(0, 0, 0);
-            margin: 0;
-            padding: 5px;
-            border: 2px solid rgb(255, 255, 255);
-
-            &:hover {
-                background-color: rgba(2, 130, 251, 0.184);
-                color: white;
-                opacity: 1;
-                transition-delay: 0.2s;
-                transition: opacity 0.4s ease;
+        @media (max-width: 600px) {
+            body {
+                background-attachment: scroll;
             }
         }
-    }
 
-    h2 {
-        text-align: center;
-        background: linear-gradient(to left,
-                rgba(255, 255, 255, 0.382),
-                rgba(0, 157, 255, 0.331));
-        margin: 20px;
-    }
+        .contenido {
+            background-color: rgba(0, 0, 0, 0);
+            margin: auto;
+            padding: 2px;
+            margin-top: 30px;
+            width: 80%;
+        }
 
-    .casilla {
-        background-color: rgba(59, 42, 42, 0.372);
-        color: rgb(13, 36, 246);
-        margin: 20px;
-        margin-top: 0px;
-        margin-bottom: 0px;
-        padding: 5px;
-    }
+        .imagen {
+            width: 50%;
+            float: left;
+        }
 
-    .apartado {
-        background-color: rgba(0, 157, 255, 0.268);
-        margin: 20px;
-        margin-bottom: 200px;
-    }
+        .imagen2 {
+            width: 50%;
+            float: right;
+        }
 
-    .textoapartado {
-        text-align: right;
-    }
+        h1 {
+            background: linear-gradient(to left,
+                    rgba(0, 0, 0, 0.382),
+                    rgba(255, 255, 255, 0.352));
+            text-align: center;
+            margin: 10px;
+            margin-bottom: 0px;
+            padding: 3px;
+            color: white;
+        }
 
-    .apartado2 {
-        background-color: rgba(0, 157, 255, 0.268);
-        margin: 20px;
-        margin-bottom: 200px;
-    }
+        .menu {
+            background-color: rgba(0, 0, 0, 0.15);
+            text-align: center;
+            padding: 14px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            column-gap: 30px;
+            row-gap: 24px;
 
-    .textoapartado2 {
-        text-align: left;
-    }
+            a {
+                text-decoration: none;
+                color: rgb(255, 255, 255);
+                margin: 0;
+                padding: 5px;
+                border: 2px solid rgb(255, 255, 255);
 
-    .consola {
-        float: left;
-        width: 20%;
-    }
+                &:hover {
+                    background-color: rgba(0, 0, 0, 0.184);
+                    color: rgb(0, 0, 0);
+                    opacity: 1;
+                    transition-delay: 0.2s;
+                    transition: opacity 0.4s ease;
+                }
+            }
+        }
 
-    .consola2 {
-        float: right;
-        width: 20%;
-    }
-</style>
+        h2 {
+            text-align: center;
+            background: linear-gradient(to left,
+                    rgba(0, 0, 0, 0.382),
+                    rgba(255, 255, 255, 0.331));
+            margin: 20px;
+            color: white;
+        }
+
+        .casilla {
+            background-color: rgba(59, 42, 42, 0.372);
+            color: rgb(255, 255, 255);
+            margin: 20px;
+            margin-top: 0px;
+            margin-bottom: 0px;
+            padding: 5px;
+        }
+
+        .video {
+            float: right;
+        }
+
+        .video2 {
+            float: left;
+        }
+
+        .assasins {
+            display: flow-root;
+            background-color: rgba(82, 82, 82, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: rgb(255, 255, 255);
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+                color: rgb(255, 255, 255);
+            }
+        }
+
+        .thecrew {
+            display: flow-root;
+            background-color: rgba(0, 225, 255, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: white;
+            }
+
+            ul {
+                list-style-position: inside;
+                padding-left: 20px;
+                color: white;
+            }
+        }
+
+        .rayman {
+            display: flow-root;
+            background-color: rgba(255, 217, 0, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: rgb(255, 255, 255);
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+                color: rgb(255, 255, 255);
+            }
+        }
+
+        .farcry {
+            display: flow-root;
+            background-color: rgba(255, 0, 0, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: white;
+            }
+
+            ul {
+                list-style-position: inside;
+                padding-left: 20px;
+                color: white;
+            }
+        }
+
+        .tomclancy {
+            display: flow-root;
+            background-color: rgba(165, 165, 165, 0.268);
+            margin-bottom: 10px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: rgb(255, 255, 255);
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+                color: rgb(255, 255, 255);
+            }
+        }
+
+        footer {
+            background-color: rgba(255, 255, 255, 0.268);
+        }
+    </style>
+</head>
 
 <body>
     <div class="contenido">
@@ -122,14 +233,133 @@
         <main class="menu">
             <a href="../index.html">Inicio</a>
             <a href="#definicion">Definicion</a>
-            <a href="#consolas">Consolas</a>
             <a href="#videojuegos">Videojuegos</a>
         </main>
 
-        <p class="casilla" id="definicion">Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias vel optio beatae quo atque minus non obcaecati? Facere asperiores doloremque nisi ipsam ex natus quasi maxime aut minima accusantium! Reiciendis.</p>
+        <p class="casilla" id="definicion">es una empresa desarrolladora y distribuidora de videojuegos francesa,
+            fundada el 28 de marzo de 1986 en Carentoir, en Bretaña, Francia. Yves Guillemot, uno de los fundadores, es
+            el actual director ejecutivo y presidente de la compañía.</p>
         <br>
-        
+
         <h2 id="videojuegos">Videojuegos Principales</h2>
+
+        <div class="assasins">
+            <img src="../img/assasinsCreed.jpg" alt="Assasins Creed" class="imagen">
+
+            <h3>Assasins Creed</h3>
+
+            <p>Una de las sagas más reconocidas y mas jugadas de la historia de Activision que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Assassin's Creed (2007)</li>
+                <li>Assassin's Creed II (2009)</li>
+                <li>Assassin's Creed: Brotherhood (2010)</li>
+                <li>Assassin's Creed: Revelations (2011)</li>
+                <li>Assassin's Creed III (2012)</li>
+                <li>Assassin's Creed IV: Black Flag	(2013)</li>
+                <li>Assassin's Creed Rogue (2014)</li>
+                <li>Assassin's Creed Unity (2014)</li>
+                <li>Assassin's Creed Syndicate (2015)</li>
+                <li>Assassin's Creed Origins (2017)</li>
+                <li>Assassin's Creed Odyssey (2018)</li>
+                <li>Assassin's Creed Valhalla (2020)</li>
+                <li>Assassin's Creed Mirage	(2023)</li>
+                <li>Assassin's Creed Shadows (2025)</li>
+                <li>Assassin's Creed Black Flag Resynced (2026)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video" src="https://www.youtube.com/embed/WjsTLe7bBUA?si=coGbcfCPEcEGpq13" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="thecrew">
+            <img src="../img/theCrew.jpg" alt="The Crew" class="imagen2">
+
+            <h3>The Crew</h3>
+
+            <p>Uno de los juegos mas reconocidos de Ubisoft que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>The Crew (2014)</li>
+                <li>The Crew 2 (2018)</li>
+                <li>The Crew Motorfest (2023)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video2" src="https://www.youtube.com/embed/kpVfIqxsE24?si=c7oCOlK_FmxqqIcH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="rayman">
+            <img src="../img/rayman.jpg" alt="Rayman" class="imagen">
+
+            <h3>Rayman</h3>
+
+            <p>Reconocida saga de Ubisoft, muy popular, que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Rayman (1995)</li>
+                <li>Rayman 2: The Great Escape (1999)</li>
+                <li>Rayman 3: Hoodlum Havoc</li>
+                <li>Rayman Origins (2011)</li>
+                <li>Rayman Legends (2013)</li>
+                <li>Rayman Legends Retold (2026)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video" src="https://www.youtube.com/embed/2_7BQ9hLGkk?si=SI5xekYvikXdGsGf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="farcry">
+            <img src="../img/farCry.jpg" alt="Far Cry" class="imagen2">
+
+            <h3>Far Cry</h3>
+
+            <p>Reconocida saga de Ubisoft que cuenta con las siguientes entregas</p>
+
+            <ul>
+                <li>Far Cry (2004)</li>
+                <li>Far Cry 2 (2008)</li>
+                <li>Far Cry 3 (2012)</li>
+                <li>Far Cry 4 (2014)</li>
+                <li>Far Cry Primal (2016)</li>
+                <li>Far Cry 5 (2018)</li>
+                <li>Far Cry 6 (2021)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video2" src="https://www.youtube.com/embed/-IJuKT1mHO8?si=zi6sKcrb1WZFr2VA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="tomclancy">
+            <img src="../img/rainbowSix.jpg" alt="Tom Clancy" class="imagen">
+
+            <h3>Tom Clancy</h3>
+
+            <p>Reconocida saga de Ubisoft que cuenta con las siguientes entregas divididas en sagas:</p>
+
+            <ul>
+                <li>Tom Clancy's Politika (1997)</li>
+                <li>Tom Clancy's ruthless.com (1998)</li>
+                <li>Tom Clancy's Rainbow Six (1998 - 2025)</li>
+                <li>Tom Clancy's Ghost Recon (2001 - 2019)</li>
+                <li>Tom Clancy's Splinter Cell (2002 - 2013)</li>
+                <li>The Sum of All Fears (2002)</li>
+                <li>Tom Clancy's EndWar (2008)</li>
+                <li>Tom Clancy's H.A.W.X. (2009)</li>
+                <li>Tom Clancy's H.A.W.X. 2 (2010)</li>
+                <li>Tom Clancy's The Division (2016)</li>
+                <li>Tom Clancy's The Division 2 (2019)</li>
+                <li>Tom Clancy's Elite Squad (2020)</li>
+                <li>Tom Clancy's The Division Resurgence (2023)</li>
+                <li>XDefiant (2024 — murió en 2025)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video" src="https://www.youtube.com/embed/BI9fgQY0d5I?si=e1T1-lh_P5fd8zzO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <footer>
+            <p>&copy; 2026. Todos los derechos reservados</p>
+            <a href="https://github.com/Miguel-LP-08">Miguel-LP-08</a>
+            <br>
+            <a href="https://github.com/dav14l">dav14l</a>
+        </footer>
     </div>
 </body>
+
 </html>

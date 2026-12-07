@@ -1,11 +1,399 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Activision</title>
+    <style>
+        body {
+            background-image: url("../img/activision-fondo.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                background-attachment: scroll;
+            }
+        }
+
+        .contenido {
+            background-color: rgba(0, 0, 0, 0);
+            margin: auto;
+            padding: 2px;
+            margin-top: 30px;
+            width: 80%;
+        }
+
+        .imagen {
+            width: 50%;
+            float: left;
+        }
+
+        .imagen2 {
+            width: 50%;
+            float: right;
+        }
+
+        h1 {
+            background: linear-gradient(to left,
+                    rgba(255, 255, 255, 0.382),
+                    rgba(0, 0, 0, 0.352));
+            text-align: center;
+            margin: 10px;
+            margin-bottom: 0px;
+            padding: 3px;
+            color: white;
+        }
+
+        .menu {
+            background-color: rgba(0, 0, 0, 0.15);
+            text-align: center;
+            padding: 14px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            column-gap: 30px;
+            row-gap: 24px;
+
+            a {
+                text-decoration: none;
+                color: rgb(255, 255, 255);
+                margin: 0;
+                padding: 5px;
+                border: 2px solid rgb(255, 255, 255);
+
+                &:hover {
+                    background-color: rgba(0, 0, 0, 0.184);
+                    color: rgb(0, 0, 0);
+                    opacity: 1;
+                    transition-delay: 0.2s;
+                    transition: opacity 0.4s ease;
+                }
+            }
+        }
+
+        h2 {
+            text-align: center;
+            background: linear-gradient(to left,
+                    rgba(255, 255, 255, 0.382),
+                    rgba(0, 0, 0, 0.331));
+            margin: 20px;
+            color: white;
+        }
+
+        .casilla {
+            background-color: rgba(59, 42, 42, 0.372);
+            color: rgb(255, 255, 255);
+            margin: 20px;
+            margin-top: 0px;
+            margin-bottom: 0px;
+            padding: 5px;
+        }
+
+        .video {
+            float: right;
+        }
+
+        .video2 {
+            float: left;
+        }
+
+        .call {
+            display: flow-root;
+            background-color: rgba(82, 82, 82, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: rgb(255, 255, 255);
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+                color: rgb(255, 255, 255);
+            }
+        }
+
+        .crash {
+            display: flow-root;
+            background-color: rgba(255, 166, 0, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: white;
+            }
+
+            ul {
+                list-style-position: inside;
+                padding-left: 20px;
+                color: white;
+            }
+        }
+
+        .spyro {
+            display: flow-root;
+            background-color: rgba(140, 0, 255, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: rgb(255, 255, 255);
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+                color: rgb(255, 255, 255);
+            }
+        }
+
+        .sekiro {
+            display: flow-root;
+            background-color: rgba(255, 0, 0, 0.268);
+            margin-bottom: 200px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: white;
+            }
+
+            ul {
+                list-style-position: inside;
+                padding-left: 20px;
+                color: white;
+            }
+        }
+
+        .skylanders {
+            display: flow-root;
+            background-color: rgba(0, 195, 255, 0.268);
+            margin-bottom: 10px;
+
+            h3 {
+                font-size: 25px;
+                text-align: center;
+                color: white;
+            }
+
+            p {
+                font-size: 20px;
+                color: rgb(255, 255, 255);
+            }
+
+            ul {
+                list-style-position: inside;
+                margin-left: 50%;
+                color: rgb(255, 255, 255);
+            }
+        }
+
+        footer {
+            background-color: rgba(0, 0, 0, 0.268);
+
+            p {
+                color: white;
+            }
+
+            a {
+                color: white;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    
+    <div class="contenido">
+        <h1>Activision</h1>
+        <main class="menu">
+            <a href="../index.html">Inicio</a>
+            <a href="#definicion">Definicion</a>
+            <a href="#videojuegos">Videojuegos</a>
+        </main>
+
+        <p class="casilla" id="definicion">es una empresa de videojuegos estadounidense propiedad de Activision
+            Blizzard. Fue el primer desarrollador y distribuidor independiente de este tipo de juegos, fundado el 1 de
+            octubre de 1979 y con sede en Santa Mónica, California.</p>
+        <br>
+
+        <h2 id="videojuegos">Videojuegos Principales</h2>
+
+        <div class="call">
+            <img src="../img/callOfDuty.jpg" alt="Call of Duty" class="imagen">
+
+            <h3>Call of Duty</h3>
+
+            <p>La saga mas reconocida de Activision que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Call of Duty (2003)</li>
+                <li>Call of Duty 2 (2005)</li>
+                <li>Call of Duty 3 (2006)</li>
+                <li>Call of Duty 4: Modern Warfare (2007)</li>
+                <li>Call of Duty: World at War (2008)</li>
+                <li>Call of Duty: Modern Warfare 2 (2009)</li>
+                <li>Call of Duty: Black Ops (2010)</li>
+                <li>Call of Duty: Modern Warfare 3 (2011)</li>
+                <li>Call of Duty: Black Ops II (2012)</li>
+                <li>Call of Duty: Ghosts (2013)</li>
+                <li>Call of Duty: Advanced Warfare (2014)</li>
+                <li>Call of Duty: Black Ops III (2015)</li>
+                <li>Call of Duty: Infinite Warfare (2016)</li>
+                <li>Call of Duty: WWII (2017)</li>
+                <li>Call of Duty: Black Ops 4 (2018)</li>
+                <li>Call of Duty: Modern Warfare (2019)</li>
+                <li>Call of Duty: Black Ops Cold War (2020)</li>
+                <li>Call of Duty: Vanguard (2021)</li>
+                <li>Call of Duty: Modern Warfare II (2022)</li>
+                <li>Call of Duty: Modern Warfare III (2023)</li>
+                <li>Call of Duty: Black Ops 6 (2024)</li>
+                <li>Call of Duty: Black Ops 7 (2025)</li>
+                <li>Call of Duty: Modern Warfare 4 (2026)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video"
+                src="https://www.youtube.com/embed/jLbst85USN8?si=_L1UVHC3KuP5jozn" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="crash">
+            <img src="../img/crashBandicoot.jpg" alt="Crash Bandicoot" class="imagen2">
+
+            <h3>Crash Bandicoot</h3>
+
+            <p>Reconocida saga de Activision que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Crash Bandicoot (1996) </li>
+                <li>Crash Bandicoot 2: Cortex Strikes Back (1997)</li>
+                <li>Crash Bandicoot 3: Warped (1998)</li>
+                <li>Crash Team Racing (1999)</li>
+                <li>Crash Bandicoot: La venganza de Cortex (2001)</li>
+                <li>Crash Nitro Kart (2003)</li>
+                <li>Crash Twinsanity (2004)</li>
+                <li>Crash Tag Team Racing (2005)</li>
+                <li>Crash of the Titans (2007)</li>
+                <li>Crash: Mind over Mutant (2008)</li>
+                <li>Crash Bandicoot N. Sane Trilogy (2017)</li>
+                <li>Crash Team Racing Nitro-Fueled (2019)</li>
+                <li>Crash Bandicoot 4: It's About Time (2020)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video2"
+                src="https://www.youtube.com/embed/U1qGQqOkZI8?si=oWdbSXnc58nIFdPK" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="spyro">
+            <img src="../img/spyro.jpg" alt="Spyro" class="imagen">
+
+            <h3>Spyro</h3>
+
+            <p>Saga conocida de Activision que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Spyro the Dragon (1998)</li>
+                <li>Spyro 2: En busca de los talismanes (1999)</li>
+                <li>Spyro: El año del dragón (2000)</li>
+                <li>Spyro: Season of Ice (2001)</li>
+                <li>Spyro 2: Season of Flame (2002)</li>
+                <li>Spyro: Enter the Dragonfly (2002)</li>
+                <li>Spyro: Attack of the Rhynocs (Spyro Adventure) (2003)</li>
+                <li>Spyro Orange: The Cortex Conspiracy (Spyro Fusion) (2004)</li>
+                <li>Spyro: A Hero's Tail (2004)</li>
+                <li>Spyro: Shadow Legacy (2005)</li>
+                <li>La Leyenda de Spyro: Un nuevo comienzo (A New Beginning) (2006)</li>
+                <li>La Leyenda de Spyro: La noche eterna (The Eternal Night) (2007)</li>
+                <li>La Leyenda de Spyro: La fuerza del dragón (Dawn of the Dragon) (2008)</li>
+                <li>Spyro Reignited Trilogy (2018)</li>
+                <li>Spyro: A Realm Beyond (en desarrollo)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video"
+                src="https://www.youtube.com/embed/pQlenskhoxI?si=NhO7AHnQO8X6koHC" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="sekiro">
+            <img src="../img/sekiro.jpg" alt="Sekiro" class="imagen2">
+
+            <h3>Sekiro</h3>
+
+            <p>Reconocido juego de Activision llamado Sekiro: Shadows Die Twice, lanzado en 2019 que consiguio el GOTY y
+                se convirtio en un juego popular</p>
+
+            <iframe width="460" height="215" class="video2"
+                src="https://www.youtube.com/embed/rXMX4YJ7Lks?si=QgjQKTWApvoNJJik" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="skylanders">
+            <img src="../img/skylanders.jpg" alt="Skylanders" class="imagen">
+
+            <h3>Skylanders</h3>
+
+            <p>Reconocida saga de Activision que cuenta con las siguientes entregas:</p>
+
+            <ul>
+                <li>Skylanders: Spyro's Adventure (2011)</li>
+                <li>Skylanders: Giants (2012)</li>
+                <li>Skylanders: Swap Force (2013)</li>
+                <li>Skylanders: Trap Team (2014)</li>
+                <li>Skylanders: SuperChargers (2015)</li>
+                <li>Skylanders: Imaginators (2016)</li>
+            </ul>
+
+            <iframe width="460" height="215" class="video" src="https://www.youtube.com/embed/8RsVPm4Hby0?si=8rniIpp5Aj08chfR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <footer>
+            <p>&copy; 2026. Todos los derechos reservados</p>
+            <a href="https://github.com/Miguel-LP-08">Miguel-LP-08</a>
+            <br>
+            <a href="https://github.com/dav14l">dav14l</a>
+        </footer>
+    </div>
 </body>
+
 </html>
